@@ -1,0 +1,75 @@
+<view class="container">
+  <view class="mode-banner {{modeClass}}"><text class="status-dot"></text>{{modeLabel}}</view>
+  <view class="title">班级学情看板</view>
+  <view class="subtitle">学生自愿分享学习记录，老师诊断全班卡点</view>
+
+  <view class="stats-card" wx:if="{{realStats}}">
+    <view class="stats-title">本机真实记录 <text class="badge-real"><text class="status-dot ok"></text>真实</text></view>
+    <view class="stats-row">
+      <view class="stat-item"><text class="stat-num">{{realStats.total}}</text><text class="stat-label">练习次数</text></view>
+      <view class="stat-item"><text class="stat-num">{{realStats.avgRetry}}</text><text class="stat-label">平均重试</text></view>
+      <view class="stat-item"><text class="stat-num">{{realStats.firstTryRate}}%</text><text class="stat-label">一次通过率</text></view>
+      <view class="stat-item"><text class="stat-num">{{realStats.topicCount}}</text><text class="stat-label">覆盖知识点</text></view>
+    </view>
+    <view class="bar-row" wx:for="{{realStats.stuckBars}}" wx:key="label">
+      <text class="bar-label">{{item.label}}</text>
+      <view class="bar-track"><view class="bar-fill stuck" style="width: {{item.pct}}%"></view></view>
+      <text class="bar-count">{{item.count}}</text>
+    </view>
+    <view class="tip-line">数据来自这台设备上的真实学习记录（最多保留 50 条）</view>
+  </view>
+  <view class="card" wx:else>
+    <view class="label">这台设备还没有学习记录</view>
+    <view class="hint-tip">先去首页练一题，回来这里就能看到真实统计</view>
+  </view>
+
+  <view class="card" wx:if="{{!loaded}}">
+    <text class="label">输入班级分享码</text>
+    <input class="input" placeholder="例如：CLASS-2026" value="{{code}}" bindinput="onCodeInput" />
+    <view class="btn" hover-class="hover-btn" bindtap="onView">查看班级学情</view>
+    <view class="hint-tip">输入老师发给你的班级分享码，就能查看班级整体学习情况</view>
+  </view>
+
+  <block wx:if="{{loaded && stats}}">
+    <view class="stats-card">
+      <view class="stats-title">演示班级概览 <text class="badge-demo"><text class="status-dot warn"></text>模拟</text></view>
+      <view class="stats-row">
+        <view class="stat-item"><text class="stat-num">{{stats.studentCount}}</text><text class="stat-label">练习人数</text></view>
+        <view class="stat-item"><text class="stat-num">{{stats.total}}</text><text class="stat-label">总练习次数</text></view>
+        <view class="stat-item"><text class="stat-num">{{stats.avgRetry}}</text><text class="stat-label">平均重试</text></view>
+        <view class="stat-item"><text class="stat-num">{{stats.firstTryRate}}%</text><text class="stat-label">一次通过率</text></view>
+      </view>
+    </view>
+
+    <view class="stats-card">
+      <view class="stats-title">高频卡点（全班）</view>
+      <view class="bar-row" wx:for="{{stats.stuckBars}}" wx:key="label">
+        <text class="bar-label">{{item.label}}</text>
+        <view class="bar-track"><view class="bar-fill stuck" style="width: {{item.pct}}%"></view></view>
+        <text class="bar-count">{{item.count}}</text>
+      </view>
+    </view>
+
+    <view class="stats-card">
+      <view class="stats-title">知识点练习分布</view>
+      <view class="bar-row" wx:for="{{stats.topicBars}}" wx:key="topic">
+        <text class="bar-label">{{item.topic}}</text>
+        <view class="bar-track"><view class="bar-fill retry" style="width: {{item.pct}}%"></view></view>
+        <text class="bar-count">{{item.count}}</text>
+      </view>
+      <view class="tip-line" wx:if="{{stats.topicBars.length}}">练习最多的知识点平均重试 {{stats.topicBars[0].avgRetry}} 次</view>
+    </view>
+
+    <view class="stats-card" wx:if="{{stats.needAttention.length}}">
+      <view class="stats-title">需要关注的学生</view>
+      <view class="alert-row" wx:for="{{stats.needAttention}}" wx:key="student">
+        <text class="alert-stu">{{item.student}}</text>
+        <text class="alert-topic">{{item.topic}}</text>
+        <text class="alert-retry">重试 {{item.retryCount}} 次</text>
+      </view>
+      <view class="hint-tip">这些学生在对应知识点反复卡住，建议重点辅导</view>
+    </view>
+
+    <view class="btn-ghost" hover-class="hover-btn" bindtap="onBack">返回</view>
+  </block>
+</view>

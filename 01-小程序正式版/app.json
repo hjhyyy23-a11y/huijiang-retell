@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/explain/explain",
+    "pages/recall/recall",
+    "pages/history/history",
+    "pages/teacher/teacher",
+    "pages/topics/topics"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#2F5FD0",
+    "navigationBarTitleText": "回讲 ReTell",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F5F7FB",
+    "enablePullDownRefresh": false
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

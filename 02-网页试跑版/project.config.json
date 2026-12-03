@@ -1,0 +1,19 @@
+{
+  "description": "回讲 ReTell - 网页试跑版（单页演示，导入微信开发者工具即可跑）",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.0.0",
+  "appid": "<YOUR_APPID>",
+  "projectname": "wentui-web",
+  "condition": {}
+}

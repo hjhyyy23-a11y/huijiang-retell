@@ -1,0 +1,422 @@
+<view class="wrap {{step === 'ask' ? 'has-cta' : ''}}">
+  <view class="mode-banner {{modeClass}}"><text class="status-dot"></text>{{modeLabel}}</view>
+
+  <block wx:if="{{step !== 'history'}}">
+    <view class="brand-row">
+      <view class="mark">回</view>
+      <text class="brand-name">回讲</text>
+      <text class="brand-en">ReTell</text>
+    </view>
+    <view class="slogan">讲不回来，就是没懂</view>
+
+    <view class="steps">
+      <view class="step {{step === 'ask' || step === 'bank' ? 'on' : ''}}">
+        <text class="step-n">01</text>
+        <text class="step-t">问清楚</text>
+        <text class="step-d">这题到底在问什么</text>
+      </view>
+      <view class="step {{step === 'explain' ? 'on' : ''}}">
+        <text class="step-n">02</text>
+        <text class="step-t">讲到点</text>
+        <text class="step-d">只讲你卡住的那一步</text>
+      </view>
+      <view class="step {{step === 'recall' || step === 'done' ? 'on' : ''}}">
+        <text class="step-n">03</text>
+        <text class="step-t">讲回来</text>
+        <text class="step-d">换你讲给我听</text>
+      </view>
+    </view>
+    <view class="step-line">
+      <view class="step-fill {{step === 'explain' ? 'p2' : (step === 'recall' || step === 'done' ? 'p3' : 'p1')}}"></view>
+    </view>
+  </block>
+
+  <!-- 第一步：问清楚 -->
+  <block wx:if="{{step === 'ask'}}">
+    <view wx:if="{{review}}" class="card" hover-class="hover-card" bindtap="onReview">
+      <text class="label">🔁 上次这题没讲清，再讲一遍</text>
+      <view class="sub">{{review.question}}</view>
+      <view class="sub">讲清 {{review.passed}} / {{review.total}} 句{{review.retry ? ' · 上次重试 ' + review.retry + ' 次' : ''}} · 点这里重讲</view>
+    </view>
+
+    <!-- 卡片一：题目 -->
+    <view class="card">
+      <view class="card-head">
+        <text class="card-title">题目</text>
+        <text class="card-link" hover-class="hover-link" bindtap="onPick">题库目录与诊断（1502 道）›</text>
+      </view>
+      <textarea class="textarea" placeholder="把题目抄进来" value="{{question}}" data-field="question" bindinput="onInput" maxlength="500"></textarea>
+      <view class="pick-row">
+        <text class="pick-hint">没带题目？</text>
+        <view class="pick-btn" hover-class="hover-btn" bindtap="onPickImage">📷 拍照 / 相册识题</view>
+      </view>
+      <view wx:if="{{photoPath}}" class="photo-box">
+        <image class="photo" src="{{photoPath}}" mode="aspectFit"></image>
+        <view class="photo-tip">{{ocrTip}}</view>
+        <view class="photo-del" bindtap="onRemovePhoto">×</view>
+      </view>
+
+      <view class="field-split"></view>
+      <text class="sub-label">学到哪了</text>
+      <input wx:if="{{!topicId}}" class="input" placeholder="例如：刚学完对数的运算性质" value="{{learned}}" data-field="learned" bindinput="onInput" />
+      <view wx:else class="topic-chip" hover-class="hover-card" bindtap="onPick">
+        <text class="topic-chip-text">{{learned}}</text>
+        <text class="topic-chip-change">点击修改</text>
+      </view>
+      <view class="chip bank-entry" hover-class="hover-btn" bindtap="onPick">📖 题库目录与自适应诊断</view>
+
+      <view class="meta">
+        <text class="meta-tag">高中数学</text>
+        <text class="meta-tag">{{topicId ? '题库选入' : '手动输入'}}</text>
+        <text wx:if="{{photoPath}}" class="meta-tag">拍照识题</text>
+      </view>
+    </view>
+
+    <!-- 卡片二：卡在哪一步 -->
+    <view class="card">
+      <view class="card-head">
+        <text class="card-title">卡在哪一步？</text>
+        <text class="card-sub">必选</text>
+      </view>
+      <view class="tags">
+        <view class="tag {{stuck === item ? 'on' : ''}}" hover-class="hover-btn" wx:for="{{tags}}" wx:key="*this" data-tag="{{item}}" bindtap="onTag">{{item}}</view>
+      </view>
+      <input class="input tried-input" placeholder="补充：你试过什么（选填）" value="{{tried}}" data-field="tried" bindinput="onInput" />
+    </view>
+
+    <view wx:if="{{bankSuggestions.length}}" class="card">
+      <text class="label">🎯 今日复习建议</text>
+      <text class="sub">根据你的练习，这几处最需要再打通：</text>
+      <view wx:for="{{bankSuggestions}}" wx:key="topicId" class="suggestion" hover-class="hover-card" data-tid="{{item.topicId}}" bindtap="onSuggestPick">
+        <view class="s-topic">{{item.topicName}}</view>
+        <view class="s-meta">重试 {{item.retry}} 次 · 点一下抽题</view>
+      </view>
+    </view>
+
+    <view class="demo-link demo-entry" hover-class="hover-card" bindtap="onFillSample">不会填？点这里一键填入示例</view>
+    <view class="demo-link demo-entry" hover-class="hover-card" bindtap="onFillFuncDemo">📈 函数图像演示题：f(x)=x²−2x+3 在 [0,3] 上求值域</view>
+
+    <view class="foot-links">
+      <text class="link" hover-class="hover-link" bindtap="onHistory">看学习记录</text>
+      <text class="foot-dot">·</text>
+      <text class="link" hover-class="hover-link" bindtap="onTeacher">我是老师</text>
+    </view>
+  </block>
+
+  <!-- 底部固定主按钮：只在问清楚这一步出现 -->
+  <view wx:if="{{step === 'ask'}}" class="cta-bar">
+    <view class="btn {{canSubmit ? '' : 'off'}}" hover-class="hover-btn" bindtap="onSubmit">让 AI 只讲这一步</view>
+    <view class="cta-note">不跳步、不扩展，讲完就轮到你</view>
+  </view>
+
+  <!-- 题库目录：章节 / 年级 / 题型 -->
+  <block wx:elif="{{step === 'bank'}}">
+    <view class="card">
+      <view class="bank-head">
+        <text class="label" style="margin:0;">题库目录 · {{bankTotal}} 题 / {{bankTopicCount}} 个知识点</text>
+        <text class="link" bindtap="onBankBack">返回</text>
+      </view>
+      <input class="input" placeholder="搜知识点或章节，如：对数、导数" value="{{bankKeyword}}" data-field="bankKeyword" bindinput="onBankInput" confirm-type="search" />
+      <view class="chip-row">
+        <view wx:for="{{bankGrades}}" wx:key="k" class="chip {{bankGrade === item.k ? 'on' : ''}}" hover-class="hover-btn" data-k="{{item.k}}" bindtap="onBankGrade">{{item.l}}</view>
+      </view>
+      <view class="chip-row">
+        <view wx:for="{{bankTypes}}" wx:key="k" class="chip {{bankType === item.k ? 'on' : ''}}" hover-class="hover-btn" data-k="{{item.k}}" bindtap="onBankType">{{item.l}}</view>
+      </view>
+      <view class="chip-row">
+        <view wx:for="{{bankDiffs}}" wx:key="k" class="chip {{bankDiff === item.k ? 'on' : ''}}" hover-class="hover-btn" data-k="{{item.k}}" bindtap="onBankDiff">{{item.l}}</view>
+        <view class="chip random" hover-class="hover-btn" bindtap="onBankRandom">🎲 随机</view>
+      </view>
+      <view class="bank-hit">共 {{bankQuestions}} 道 · {{bankTopics}} 个知识点</view>
+      <view wx:if="{{bankWeak.length}}" class="bank-weak">
+        <text class="bank-weak-title">我的薄弱</text>
+        <view wx:for="{{bankWeak}}" wx:key="id" class="bank-weak-item" hover-class="hover-btn" data-tid="{{item.id}}" bindtap="onBankWeak">{{item.name}} · 重试{{item.retry}}</view>
+      </view>
+      <block wx:if="{{bankQHits.length}}">
+        <view class="bank-qhit-title">题干命中 {{bankQHits.length}} 道（点一下直接做）</view>
+        <view wx:for="{{bankQHits}}" wx:key="id" class="bank-qhit" hover-class="hover-card" data-id="{{item.id}}" bindtap="onBankPickQuestion">
+          <view class="bank-qhit-text">{{item.text}}</view>
+          <view class="bank-qhit-meta">{{item.topic}} · {{item.meta}}</view>
+        </view>
+      </block>
+    </view>
+
+    <view class="card">
+      <view wx:for="{{bankGroups}}" wx:key="chapter" class="bank-chapter">
+        <view class="bank-ch" hover-class="hover-card" data-ch="{{item.chapter}}" bindtap="onBankToggle">
+          <text class="bank-arrow {{item.open ? 'open' : ''}}">›</text>
+          <text class="bank-cname">{{item.chapter}}</text>
+          <text class="bank-cnt">{{item.count}} 题</text>
+        </view>
+        <block wx:if="{{item.open}}">
+          <block wx:if="{{item.sections.length > 1}}">
+            <view wx:for="{{item.sections}}" wx:for-item="sec" wx:key="section" class="bank-section">
+              <view class="bank-sec" hover-class="hover-card" data-ch="{{item.chapter}}" data-sec="{{sec.section}}" bindtap="onBankToggleSection">
+                <text class="bank-arrow sm {{sec.open ? 'open' : ''}}">›</text>
+                <text class="bank-secname">{{sec.section}}</text>
+                <text class="bank-seccnt">{{sec.count}} 题</text>
+              </view>
+              <view wx:if="{{sec.open}}" class="bank-topics">
+                <view wx:for="{{sec.topics}}" wx:for-item="t" wx:key="id" class="bank-tblk">
+                  <view class="bank-topic" hover-class="hover-card" data-tid="{{t.id}}" bindtap="onBankPick">
+                    <text class="bank-tname">{{t.name}}</text>
+                    <text class="bank-tcnt">{{t.count}} 题 · {{t.qopen ? '收起' : '选题'}}</text>
+                  </view>
+                  <view wx:if="{{t.qopen}}" class="bank-qlist">
+                    <view wx:for="{{t.qs}}" wx:key="id" class="bank-qitem" hover-class="hover-card" data-id="{{item.id}}" bindtap="onBankPickQuestion">
+                      <text class="bank-qtext">{{item.text}}</text>
+                      <text class="bank-qmeta">{{item.meta}}</text>
+                    </view>
+                  </view>
+                </view>
+              </view>
+            </view>
+          </block>
+          <block wx:else>
+            <view class="bank-topics">
+              <view wx:for="{{item.sections[0].topics}}" wx:for-item="t" wx:key="id" class="bank-tblk">
+                <view class="bank-topic" hover-class="hover-card" data-tid="{{t.id}}" bindtap="onBankPick">
+                  <text class="bank-tname">{{t.name}}</text>
+                  <text class="bank-tcnt">{{t.count}} 题 · {{t.qopen ? '收起' : '选题'}}</text>
+                </view>
+                <view wx:if="{{t.qopen}}" class="bank-qlist">
+                  <view wx:for="{{t.qs}}" wx:key="id" class="bank-qitem" hover-class="hover-card" data-id="{{item.id}}" bindtap="onBankPickQuestion">
+                    <text class="bank-qtext">{{item.text}}</text>
+                    <text class="bank-qmeta">{{item.meta}}</text>
+                  </view>
+                </view>
+              </view>
+            </view>
+          </block>
+        </block>
+      </view>
+      <view wx:if="{{!bankGroups.length}}" class="bank-empty">当前条件下没有知识点</view>
+    </view>
+  </block>
+
+  <!-- 第二步：讲到点 -->
+  <block wx:elif="{{step === 'explain'}}">
+    <view class="question-bar" wx:if="{{question}}">
+      <text class="question-bar-text">{{question}}</text>
+    </view>
+    <!-- 复述没过被送回讲解：写清为什么回来、缺什么；懂了可以跳过重看 -->
+    <view class="recall-notice" wx:if="{{explainNotice}}">
+      <text class="recall-notice-text">{{explainNotice}}</text>
+      <view class="recall-notice-btn" hover-class="hover-btn" bindtap="onSkipExplain">我已经懂了，直接重讲</view>
+    </view>
+    <view class="knowledge-card" wx:if="{{knowledgeCard}}">
+      <text class="kc-tag">知识点回顾</text>
+      <text class="kc-title">{{knowledgeCard.title}}</text>
+      <text class="kc-body">{{knowledgeCard.body}}</text>
+    </view>
+    <view class="card">
+      <view class="row">
+        <text class="label">第 {{bi + 1}} 块 / 共 {{blocks.length}} 块</text>
+        <text class="link" bindtap="onQuit">退出本题</text>
+      </view>
+      <view class="block-title">{{blocks[bi].title}}</view>
+      <view class="block-body">{{blocks[bi].content}}</view>
+      <view class="dots">
+        <view class="dot {{index <= bi ? 'on' : ''}}" wx:for="{{blocks}}" wx:key="index"></view>
+      </view>
+      <view class="nav-row">
+        <view class="nav-btn {{bi === 0 ? 'off' : ''}}" hover-class="hover-btn" bindtap="onPrevBlock">← 上一块</view>
+        <view class="nav-btn primary" hover-class="hover-btn" bindtap="onNextBlock">{{bi + 1 < blocks.length ? '下一块 →' : '我来讲回去'}}</view>
+      </view>
+    </view>
+
+    <!-- 演示题专用：函数图像互动（f(x)=x²−2x+3，拖动 L、R 看区间变化） -->
+    <view class="card fig-card" wx:if="{{isFuncDemo}}">
+      <view class="row">
+        <text class="label">函数图像互动 · 演示</text>
+      </view>
+      <view class="fig-formula">y = x² − 2x + 3</view>
+      <canvas type="2d" id="funcCanvas" class="fig-canvas"></canvas>
+      <view class="fig-readout">
+        <view class="fig-line">{{figLine1}}</view>
+        <view class="fig-line" wx:if="{{figLine2}}">{{figLine2}}</view>
+        <view class="fig-line fig-line-muted" wx:if="{{figReasonLine}}">{{figReasonLine}}</view>
+        <view class="fig-line fig-line-strong">{{figRangeLine}}</view>
+      </view>
+      <view class="fig-slider">
+        <slider class="fig-slider-ctl" min="-1" max="4" step="0.5" value="{{figL}}" activeColor="#5BFFA8" backgroundColor="rgba(255, 255, 255, 0.14)" block-size="24" data-key="figL" bindchanging="onFigChange" bindchange="onFigChange" />
+        <text class="fig-val">{{figLVal}}</text>
+      </view>
+      <view class="fig-slider">
+        <slider class="fig-slider-ctl" min="-1" max="4" step="0.5" value="{{figR}}" activeColor="#5BFFA8" backgroundColor="rgba(255, 255, 255, 0.14)" block-size="24" data-key="figR" bindchanging="onFigChange" bindchange="onFigChange" />
+        <text class="fig-val">{{figRVal}}</text>
+      </view>
+    </view>
+
+    <!-- 延伸学习：点一下复制 B 站讲解链接；videoUrl 为空时整张卡隐藏 -->
+    <view wx:if="{{videoUrl}}" class="card ext-card" hover-class="hover-card" bindtap="onCopyVideo">
+      <view class="ext-head">
+        <text class="ext-title">延伸学习 · 看 3 分钟讲解</text>
+        <text class="ext-action">复制链接 ›</text>
+      </view>
+      <text class="ext-desc">点一下复制 B 站短视频链接，到浏览器粘贴打开</text>
+    </view>
+  </block>
+
+  <!-- 第三步：讲回来 -->
+  <block wx:elif="{{step === 'recall'}}">
+    <view class="card">
+      <view class="row">
+        <text class="label">讲回来 · 第 {{qi + 1}} 问 / 共 {{qs.length}} 问</text>
+        <text class="link" bindtap="onQuit">退出本题</text>
+      </view>
+      <view class="block-title">{{qs[qi].q}}</view>
+
+      <view class="howto">
+        <view class="howto-head" bindtap="onToggleHow">
+          <text class="howto-title">怎么讲</text>
+          <text class="howto-toggle">{{howOpen ? '收起' : '展开'}}</text>
+        </view>
+        <view wx:if="{{howOpen}}" class="howto-body">
+          <view class="howto-step"><text class="howto-num">①</text><text class="howto-txt">这题要求什么</text></view>
+          <view class="howto-step"><text class="howto-num">②</text><text class="howto-txt">我卡在哪一步</text></view>
+          <view class="howto-step"><text class="howto-num">③</text><text class="howto-txt">关键那一步怎么做</text></view>
+          <view class="howto-step"><text class="howto-num">④</text><text class="howto-txt">结果是多少</text></view>
+          <view wx:if="{{curPoints.length}}" class="howto-line">{{curPassLine}}</view>
+          <view wx:if="{{curPoints.length}}" class="howto-list-title">要点清单（只列方向，不列原词）</view>
+          <view wx:for="{{curPoints}}" wx:key="*this" class="howto-point">
+            <text class="howto-num">{{index + 1}}</text>
+            <text class="howto-txt">{{item}}</text>
+          </view>
+        </view>
+      </view>
+
+      <textarea class="textarea" placeholder="用你自己的话讲一遍，说清「为什么」" value="{{answer}}" bindinput="onAnswer" maxlength="500"></textarea>
+      <view class="pick-row">
+        <text class="link" bindtap="onBackToExplain">回看讲解</text>
+        <text class="pick-hint">答不出可以先回去看</text>
+      </view>
+      <view class="fb {{passed ? 'ok' : ''}}" wx:if="{{feedback}}">{{feedback}}</view>
+      <view class="point-result {{pointResult.pass ? 'ok' : 'no'}}" wx:if="{{pointResult}}">
+        <view class="point-result-head">讲到 {{pointResult.hitCount}}/{{pointResult.total}} 个要点</view>
+        <view wx:if="{{pointResult.note}}" class="point-result-line">{{pointResult.note}}</view>
+      </view>
+      <view class="hint" wx:if="{{hint}}">提示：{{hint}}</view>
+      <view class="demo" wx:if="{{showDemo && demo}}">
+        <text class="demo-label">可以试着这样说：</text>
+        <text class="demo-text">{{demo}}</text>
+        <view class="demo-btn" hover-class="hover-btn" bindtap="onUseDemo">照这句填进去，再改成我自己的话</view>
+      </view>
+      <view class="demo-link" wx:if="{{!showDemo}}" hover-class="hover-link" bindtap="onShowDemo">不会说？看一句示范</view>
+      <view class="judge-tip">AI 判定只做辅助引导，不是绝对评分。讲清楚了可以手动标记通过。</view>
+      <view class="nav-row">
+        <view class="nav-btn {{qi === 0 ? 'off' : ''}}" hover-class="hover-btn" bindtap="onPrevQ">← 上一问</view>
+        <view class="nav-btn primary" wx:if="{{!passed}}" hover-class="hover-btn" bindtap="onJudge">提交</view>
+        <view class="nav-btn primary" wx:else hover-class="hover-btn" bindtap="onNextQ">下一问 →</view>
+      </view>
+      <view wx:if="{{!passed}}" class="manual-pass" hover-class="hover-link" bindtap="onManualPass">我认为我讲清楚了，手动标记通过</view>
+    </view>
+  </block>
+
+  <!-- 完成 -->
+  <block wx:elif="{{step === 'done'}}">
+    <view class="card">
+      <view class="block-title">这一轮讲完了</view>
+      <view class="stat">这一轮讲清了 {{settlement.passed}} / {{settlement.total}} 句</view>
+      <view wx:if="{{settlement.missKind === 'miss'}}" class="stat">还差一句：第 {{settlement.missNo}} 问「{{settlement.missQ}}」</view>
+      <view wx:if="{{settlement.missKind === 'hard'}}" class="stat">这一轮最卡的是：第 {{settlement.missNo}} 问「{{settlement.missQ}}」</view>
+      <view class="stat">{{settlement.advice}}</view>
+      <view class="stat">答错重试：{{retry}} 次</view>
+      <view wx:if="{{streak.text}}" class="stat">{{streak.text}}</view>
+      <view class="stat">记录：{{saved ? '已保存' : '未保存'}}</view>
+      <view wx:if="{{!saved}}" class="btn" hover-class="hover-btn" bindtap="onSave">保存到学习记录</view>
+      <view wx:else class="btn off">已保存</view>
+      <view wx:if="{{settlement.action === 'review'}}" class="btn" hover-class="hover-btn" bindtap="onReviewAgain">再讲一遍</view>
+      <view class="btn ghost" hover-class="hover-btn" bindtap="onAgain">换一题</view>
+    </view>
+  </block>
+
+  <!-- 记录 -->
+  <block wx:elif="{{step === 'history'}}">
+    <view class="stats-card" wx:if="{{stats}}">
+      <view class="stats-title">学习小结</view>
+      <view class="stats-row">
+        <view class="stat-item">
+          <text class="stat-num">{{stats.total}}</text>
+          <text class="stat-label">练习题数</text>
+        </view>
+        <view class="stat-item">
+          <text class="stat-num">{{stats.avgRetry}}</text>
+          <text class="stat-label">平均重试</text>
+        </view>
+        <view class="stat-item">
+          <text class="stat-num">{{stats.firstTryRate}}%</text>
+          <text class="stat-label">一次通过率</text>
+        </view>
+      </view>
+      <view class="chart-block">
+        <view class="chart-title">高频卡点</view>
+        <view class="bar-row" wx:for="{{stats.stuckBars}}" wx:key="label">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track"><view class="bar-fill stuck" style="width: {{item.pct}}%"></view></view>
+          <text class="bar-count">{{item.count}}</text>
+        </view>
+      </view>
+      <view class="chart-block">
+        <view class="chart-title">最近练习 · 重试次数</view>
+        <view class="bar-row" wx:for="{{stats.retryBars}}" wx:key="label">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track"><view class="bar-fill retry" style="width: {{item.pct}}%"></view></view>
+          <text class="bar-count">{{item.count}}</text>
+        </view>
+      </view>
+      <view class="chart-block" wx:if="{{stats.topicBars.length}}">
+        <view class="chart-title">最费劲的知识点 · 累计重试</view>
+        <view class="bar-row" wx:for="{{stats.topicBars}}" wx:key="label">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track"><view class="bar-fill stuck" style="width: {{item.pct}}%"></view></view>
+          <text class="bar-count">{{item.count}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="card">
+      <view class="row">
+        <text class="block-title">学习记录</text>
+      </view>
+      <view wx:if="{{records.length === 0}}" class="empty-state">
+        <view class="empty-graphic">
+          <view class="empty-line"></view>
+          <view class="empty-line short"></view>
+        </view>
+        <view class="pick-hint">还没有记录</view>
+        <view class="btn ghost" hover-class="hover-btn" bindtap="onBack">去练一题</view>
+      </view>
+      <view class="rec" wx:for="{{records}}" wx:key="time">
+        <view class="rec-q">{{item.question}}</view>
+        <view class="rec-m">{{item.timeText}} · 卡点：{{item.stuck}} · 讲回 {{item.passedCount}} 问，重试 {{item.retry}} 次</view>
+        <view wx:if="{{item.answers && item.answers.length}}" class="rec-toggle" hover-class="hover-btn" data-idx="{{index}}" bindtap="toggleHistory">
+          {{expandedIdx === index ? '收起复述历史' : '查看复述历史（' + item.answers.length + ' 条）'}}
+        </view>
+        <view wx:if="{{expandedIdx === index && item.answers}}" class="rec-history">
+          <view class="rec-h-item" wx:for="{{item.answers}}" wx:for-item="a" wx:key="t">
+            <view class="rec-h-head">第 {{a.q + 1}} 问 · <text class="status-dot {{a.pass ? 'ok' : 'no'}}"></text>{{a.pass ? '✓ 通过' : '未通过'}}</view>
+            <view class="rec-h-text">{{a.text}}</view>
+          </view>
+        </view>
+      </view>
+      <view class="clear-row">
+        <view class="btn-ghost" hover-class="hover-btn" bindtap="toggleTopicPicker">
+          {{showTopicPicker ? '收起选择' : '按知识点清空（' + topicGroups.length + '）'}}
+        </view>
+        <view class="btn-danger" hover-class="hover-btn" bindtap="onClear">全部清空</view>
+      </view>
+      <view wx:if="{{showTopicPicker && topicGroups.length}}" class="topic-picker">
+        <view class="tp-item" wx:for="{{topicGroups}}" wx:key="tid">
+          <view class="tp-info">
+            <view class="tp-name">{{item.name}}</view>
+            <view class="tp-meta">{{item.count}} 条 · 累计重试 {{item.retry}} 次</view>
+          </view>
+          <view class="tp-del" hover-class="hover-btn" data-tid="{{item.tid}}" data-name="{{item.name}}" bindtap="onClearByTopic">清空</view>
+        </view>
+      </view>
+      <view wx:if="{{showTopicPicker && !topicGroups.length}}" class="tp-empty">没有按知识点分类的记录</view>
+      <view class="btn ghost" hover-class="hover-btn" bindtap="onBack">返回</view>
+    </view>
+  </block>
+
+</view>

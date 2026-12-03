@@ -1,0 +1,9 @@
+{
+  "name": "aiExplain",
+  "version": "1.0.0",
+  "description": "AI 讲解：读取 prompts 规则并生成分块讲解",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

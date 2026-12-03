@@ -1,0 +1,9 @@
+{
+  "name": "question",
+  "version": "1.0.0",
+  "description": "题库服务：取单元、取单题、客观题判分",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

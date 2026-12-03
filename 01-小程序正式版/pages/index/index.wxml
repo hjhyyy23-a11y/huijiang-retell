@@ -1,0 +1,141 @@
+<view class="container has-cta">
+  <view class="mode-banner {{modeClass}}">{{modeLabel}}</view>
+
+  <view class="brand-row">
+    <view class="mark">回</view>
+    <text class="brand-name">回讲</text>
+    <text class="brand-en">ReTell</text>
+  </view>
+  <view class="slogan">讲不回来，就是没懂</view>
+
+  <view class="steps">
+    <view class="step on">
+      <text class="step-n">01</text>
+      <text class="step-t">问清楚</text>
+      <text class="step-d">这题到底在问什么</text>
+    </view>
+    <view class="step">
+      <text class="step-n">02</text>
+      <text class="step-t">讲到点</text>
+      <text class="step-d">只讲你卡住的那一步</text>
+    </view>
+    <view class="step">
+      <text class="step-n">03</text>
+      <text class="step-t">讲回来</text>
+      <text class="step-d">换你讲给我听</text>
+    </view>
+  </view>
+  <view class="step-line">
+    <view class="step-fill p1"></view>
+  </view>
+
+  <!-- 卡片一：题目 -->
+  <view class="card">
+    <view class="card-head">
+      <text class="card-title">题目</text>
+      <text class="card-link" bindtap="onPickQuestion">题库目录与诊断（1502 道）›</text>
+    </view>
+    <textarea
+      class="textarea"
+      placeholder="把题目抄进来，或者拍下来后打出来"
+      value="{{question}}"
+      data-field="question"
+      bindinput="onInput"
+      maxlength="500"
+    ></textarea>
+    <view class="pick-row">
+      <text class="pick-hint">没带题目？</text>
+      <view class="pick-btn photo" bindtap="onPickImage">📷 拍照 / 相册识题</view>
+    </view>
+    <view wx:if="{{photoPath}}" class="photo-box">
+      <image class="photo" src="{{photoPath}}" mode="aspectFit" />
+      <view class="photo-tip">{{ocrTip}}</view>
+      <view class="photo-del" bindtap="onRemovePhoto">×</view>
+    </view>
+
+    <view class="field-split"></view>
+    <text class="sub-label">学到哪了</text>
+    <input
+      wx:if="{{!topicId}}"
+      class="input"
+      placeholder="例如：高一必修一，指数与对数"
+      value="{{learned}}"
+      data-field="learned"
+      bindinput="onInput"
+    />
+    <view wx:else class="topic-chip" bindtap="onPickTopic">
+      <text class="topic-chip-text">{{learned}}</text>
+      <text class="topic-chip-change">点击修改</text>
+    </view>
+    <view class="pick-btn" bindtap="onPickTopic">📖 从题库选知识点</view>
+
+    <view class="meta">
+      <text class="meta-tag">高中数学</text>
+      <text class="meta-tag">{{topicId ? '题库选入' : '手动输入'}}</text>
+      <text wx:if="{{photoPath}}" class="meta-tag">拍照识题</text>
+    </view>
+  </view>
+
+  <!-- 卡片二：卡在哪一步 -->
+  <view class="card">
+    <view class="card-head">
+      <text class="card-title">卡在哪一步？</text>
+      <text class="card-sub">必选</text>
+    </view>
+    <view class="tags">
+      <view
+        wx:for="{{stuckTags}}"
+        wx:key="*this"
+        class="tag {{stuck === item ? 'on' : ''}}"
+        data-tag="{{item}}"
+        bindtap="onTagTap"
+      >{{item}}</view>
+    </view>
+    <input
+      class="input tried-input"
+      placeholder="也可以自己描述，例如：根号下平方不知道怎么打开"
+      value="{{stuck}}"
+      data-field="stuck"
+      bindinput="onInput"
+    />
+  </view>
+
+  <view wx:if="{{suggestions.length}}" class="card">
+    <text class="label">🎯 今日复习建议</text>
+    <text class="sub">根据你的练习，这几处最需要再打通：</text>
+    <view wx:for="{{suggestions}}" wx:key="topicId" class="suggestion" data-tid="{{item.topicId}}" bindtap="onPickSuggest">
+      <view class="s-topic">{{item.topicName}}</view>
+      <view class="s-meta">重试 {{item.retry}} 次 · 点一下抽题</view>
+    </view>
+  </view>
+
+  <!-- 选填：你试过什么 -->
+  <view class="card">
+    <view class="card-head">
+      <text class="card-title">你试过什么</text>
+      <text class="card-sub">选填</text>
+    </view>
+    <input
+      class="input"
+      placeholder="例如：我试着先算括号，但算出来不对"
+      value="{{tried}}"
+      data-field="tried"
+      bindinput="onInput"
+    />
+  </view>
+
+  <view class="demo-link" bindtap="onFillSample">不会填？点这里一键填入示例</view>
+  <view class="demo-link" bindtap="onFillFuncDemo">📈 函数图像演示题：f(x)=x²−2x+3 在 [0,3] 上求值域</view>
+
+  <view class="foot-links">
+    <text class="foot-link" bindtap="onHistory">看学习记录</text>
+    <text class="foot-dot">·</text>
+    <text class="foot-link" bindtap="onTeacher">我是老师</text>
+  </view>
+
+  <!-- 底部固定主按钮 -->
+  <view class="cta-bar">
+    <view class="btn-primary {{canSubmit ? '' : 'disabled'}}" bindtap="onSubmit">让 AI 只讲这一步</view>
+    <view class="cta-note">不跳步、不扩展，讲完就轮到你</view>
+  </view>
+</view>

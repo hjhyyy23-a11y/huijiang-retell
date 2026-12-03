@@ -1,0 +1,610 @@
+/* 回讲 ReTell · 网页试跑版 全局样式 */
+
+page {
+  background: #F5F6FA;
+  color: #1B2340;
+  font-size: 30rpx;
+  line-height: 1.65;
+}
+
+.wrap {
+  padding: 32rpx 28rpx 60rpx;
+}
+
+.h1 {
+  font-size: 48rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+
+.brand-en {
+  font-size: 22rpx;
+  font-weight: 600;
+  color: #A8B0C0;
+  letter-spacing: 3rpx;
+  margin-left: 12rpx;
+}
+
+.sub {
+  font-size: 26rpx;
+  color: #7C8698;
+  margin-top: 8rpx;
+  line-height: 1.6;
+}
+
+.card {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  margin-top: 24rpx;
+  border: 1rpx solid rgba(27, 35, 64, 0.04);
+  box-shadow: 0 2rpx 8rpx rgba(27, 35, 64, 0.03), 0 12rpx 32rpx rgba(27, 35, 64, 0.06);
+}
+
+.label {
+  display: block;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #5A6478;
+  margin-bottom: 12rpx;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 140rpx;
+  background: #F6F8FC;
+  border: 1rpx solid #E6EAF3;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  box-sizing: border-box;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+.input {
+  background: #F6F8FC;
+  border: 1rpx solid #E6EAF3;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+}
+
+.pick-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16rpx;
+}
+
+.pick-hint {
+  font-size: 24rpx;
+  color: #7C8698;
+}
+
+.pick-btn {
+  font-size: 26rpx;
+  font-weight: 500;
+  color: #2F5FD0;
+  background: #EAF1FF;
+  border-radius: 100rpx;
+  padding: 10rpx 26rpx;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 8rpx;
+}
+
+.tag {
+  font-size: 24rpx;
+  color: #5A6478;
+  background: #F1F3F8;
+  border-radius: 100rpx;
+  padding: 10rpx 22rpx;
+  margin: 0 12rpx 12rpx 0;
+}
+
+.tag.on {
+  color: #2F5FD0;
+  background: #EAF1FF;
+}
+
+.btn {
+  margin-top: 32rpx;
+  background: linear-gradient(135deg, #3E6FE0, #2F5FD0);
+  color: #FFFFFF;
+  border-radius: 100rpx;
+  text-align: center;
+  padding: 26rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+  letter-spacing: 1rpx;
+  box-shadow: 0 10rpx 24rpx rgba(47, 95, 208, 0.22);
+}
+
+.btn.off {
+  background: #C9D0E0;
+  color: #FFFFFF;
+  box-shadow: none;
+}
+
+.btn.ghost {
+  background: #FFFFFF;
+  color: #2F5FD0;
+  border: 2rpx solid #D6DEF4;
+  box-shadow: none;
+}
+
+.block-title {
+  font-size: 34rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+
+.block-body {
+  font-size: 30rpx;
+  white-space: pre-wrap;
+}
+
+.dots {
+  display: flex;
+  margin-top: 24rpx;
+}
+
+.dot {
+  width: 60rpx;
+  height: 8rpx;
+  border-radius: 8rpx;
+  background: #E2E7F2;
+  margin-right: 12rpx;
+}
+
+.dot.on {
+  background: #2F5FD0;
+}
+
+.fb {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  color: #D0562F;
+}
+
+.fb.ok {
+  color: #1E9E6A;
+}
+
+.hint {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #7C8698;
+}
+
+.stat {
+  font-size: 30rpx;
+  margin-top: 8rpx;
+}
+
+.rec {
+  border-bottom: 2rpx solid #F1F3F8;
+  padding: 20rpx 0;
+}
+
+.rec-q {
+  font-size: 28rpx;
+}
+
+.rec-m {
+  font-size: 24rpx;
+  color: #7C8698;
+  margin-top: 6rpx;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.link {
+  font-size: 26rpx;
+  color: #2F5FD0;
+}
+
+.nav-row {
+  display: flex;
+  margin-top: 32rpx;
+}
+
+.nav-btn {
+  flex: 1;
+  text-align: center;
+  border-radius: 100rpx;
+  padding: 24rpx 0;
+  font-size: 30rpx;
+  color: #2F5FD0;
+  border: 2rpx solid #D6DEF4;
+  background: #FFFFFF;
+}
+
+.nav-btn.primary {
+  margin-left: 20rpx;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #3E6FE0, #2F5FD0);
+  border-color: #2F5FD0;
+  font-weight: 600;
+  box-shadow: 0 8rpx 20rpx rgba(47, 95, 208, 0.2);
+}
+
+.nav-btn.off {
+  color: #B9C1D4;
+  border-color: #E6EAF3;
+  background: #F5F6FA;
+}
+
+.demo {
+  margin-top: 20rpx;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #F3F6FE;
+  border: 2rpx solid #DDE5F8;
+}
+
+.demo-label {
+  display: block;
+  font-size: 24rpx;
+  color: #6B7A99;
+  margin-bottom: 10rpx;
+}
+
+.demo-text {
+  display: block;
+  font-size: 28rpx;
+  color: #1F2A44;
+  line-height: 1.7;
+}
+
+.demo-btn {
+  margin-top: 20rpx;
+  text-align: center;
+  padding: 18rpx 0;
+  border-radius: 100rpx;
+  background: #FFFFFF;
+  border: 2rpx solid #2F5FD0;
+  color: #2F5FD0;
+  font-size: 26rpx;
+}
+
+/* 模式标签：区分演示模式 / 真 AI 模式，让评委一眼看清 */
+.mode-banner {
+  text-align: center;
+  font-size: 22rpx;
+  font-weight: 600;
+  padding: 10rpx 0;
+  margin: 0 0 16rpx;
+  border-radius: 100rpx;
+  letter-spacing: 1rpx;
+}
+.mode-banner.mock {
+  background: #FFF4E5;
+  color: #A6621A;
+  border: 2rpx solid #FFE0B3;
+}
+.mode-banner.real {
+  background: #E8F7EE;
+  color: #1E9E6A;
+  border: 2rpx solid #B7E6C9;
+}
+
+.demo-link {
+  margin-top: 16rpx;
+  font-size: 24rpx;
+  color: #2F5FD0;
+}
+
+/* 首页的新手入口，做成明显的虚线块，避免新手看不见 */
+.demo-entry {
+  margin: 8rpx 0 20rpx;
+  text-align: center;
+  font-size: 26rpx;
+  padding: 22rpx 0;
+  border: 2rpx dashed #C6D4F2;
+  border-radius: 16rpx;
+  background: #F7F9FE;
+}
+
+/* 学情小结图表（记录页） */
+.stats-card {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  margin-bottom: 20rpx;
+  border: 1rpx solid rgba(27, 35, 64, 0.04);
+  box-shadow: 0 2rpx 8rpx rgba(27, 35, 64, 0.03), 0 12rpx 32rpx rgba(27, 35, 64, 0.06);
+}
+.stats-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1B2340;
+  margin-bottom: 20rpx;
+}
+.stats-row {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 24rpx;
+}
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.stat-num {
+  font-size: 46rpx;
+  font-weight: 700;
+  color: #2F5FD0;
+  line-height: 1.2;
+}
+.stat-label {
+  font-size: 22rpx;
+  color: #9AA3B8;
+  margin-top: 6rpx;
+}
+.chart-block {
+  margin-top: 20rpx;
+}
+.chart-title {
+  font-size: 26rpx;
+  color: #7C8698;
+  margin-bottom: 14rpx;
+}
+.bar-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+.bar-label {
+  width: 180rpx;
+  font-size: 24rpx;
+  color: #4A5478;
+  flex-shrink: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.bar-track {
+  flex: 1;
+  height: 24rpx;
+  background: #F0F2F8;
+  border-radius: 100rpx;
+  overflow: hidden;
+  margin: 0 14rpx;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 100rpx;
+}
+.bar-fill.stuck {
+  background: linear-gradient(90deg, #FFB347, #FF8C42);
+}
+.bar-fill.retry {
+  background: linear-gradient(90deg, #6B9BFF, #2F5FD0);
+}
+.bar-count {
+  width: 50rpx;
+  text-align: right;
+  font-size: 24rpx;
+  color: #7C8698;
+  flex-shrink: 0;
+}
+
+/* 教师入口：低调但可发现 */
+.teacher-entry {
+  margin-top: 24rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: #7C8698;
+  padding: 16rpx 0;
+}
+
+/* 知识点小卡片：讲解前先给基础回顾 */
+.knowledge-card {
+  background: linear-gradient(135deg, #F3F6FE, #EEF7FF);
+  border: 2rpx solid #DDE7FB;
+  border-radius: 20rpx;
+  padding: 24rpx 26rpx;
+  margin-top: 24rpx;
+  margin-bottom: 4rpx;
+}
+.kc-tag {
+  display: inline-block;
+  font-size: 22rpx;
+  color: #2F5FD0;
+  background: #FFFFFF;
+  border-radius: 100rpx;
+  padding: 4rpx 18rpx;
+  margin-bottom: 12rpx;
+}
+.kc-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #1B2340;
+  margin-bottom: 8rpx;
+}
+.kc-body {
+  display: block;
+  font-size: 28rpx;
+  line-height: 1.8;
+  color: #4A5478;
+}
+
+/* 判定辅助提示 + 手动通过兜底 */
+.judge-tip {
+  margin-top: 16rpx;
+  font-size: 24rpx;
+  color: #9AA3B8;
+  line-height: 1.6;
+}
+
+.manual-pass {
+  margin-top: 20rpx;
+  text-align: center;
+  font-size: 26rpx;
+  color: #2F5FD0;
+  padding: 14rpx 0;
+}
+
+/* 拍照识题 */
+.pick-btn.photo { background: #EAF1FF; color: #2F5FD0; }
+.photo-box { margin-top: 16rpx; position: relative; background: #F7F8FA; border-radius: 12rpx; padding: 12rpx; }
+.photo { width: 100%; height: 260rpx; border-radius: 8rpx; background: #ECEFF4; }
+.photo-tip { margin-top: 8rpx; font-size: 22rpx; color: #7C8698; }
+.photo-del { position: absolute; top: 4rpx; right: 12rpx; width: 44rpx; height: 44rpx; line-height: 40rpx; text-align: center; color: #fff; background: rgba(0,0,0,.45); border-radius: 50%; font-size: 30rpx; }
+
+/* 首页：已选知识点只读展示 + 今日复习建议 */
+.topic-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4rpx;
+  padding: 22rpx;
+  background: #F6F8FC;
+  border: 1rpx solid #E4E9F4;
+  border-radius: 16rpx;
+}
+.topic-chip-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 28rpx;
+  color: #1B2340;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.topic-chip-change {
+  flex-shrink: 0;
+  margin-left: 16rpx;
+  font-size: 24rpx;
+  color: #2F5FD0;
+}
+.suggestion {
+  margin-top: 16rpx;
+  padding: 20rpx 22rpx;
+  background: #F6F8FD;
+  border: 1rpx solid #E4EAF6;
+  border-radius: 16rpx;
+}
+.s-topic {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #1E2A4A;
+}
+.s-meta {
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: #7C8698;
+}
+
+/* 题库目录 */
+.bank-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12rpx; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8rpx; margin-top: 12rpx; }
+.chip { padding: 8rpx 22rpx; border-radius: 999rpx; background: #EFF2F8; color: #4B5563; font-size: 24rpx; }
+.chip.on { background: #2F5FD0; color: #fff; }
+.chip.random { margin-left: auto; background: #EAF1FF; color: #2F5FD0; }
+.bank-entry { display: inline-flex; align-items: center; margin-top: 20rpx; background: #EAF1FF; color: #2F5FD0; font-weight: 500; }
+.bank-hit { margin-top: 12rpx; font-size: 22rpx; color: #7C8698; }
+.bank-chapter { border-bottom: 1rpx solid #F1F4FA; }
+.bank-ch { display: flex; align-items: center; padding: 18rpx 0; }
+.bank-arrow { width: 28rpx; color: #C3CAD9; font-size: 30rpx; transition: transform .15s; }
+.bank-arrow.open { transform: rotate(90deg); }
+.bank-cname { flex: 1; font-size: 26rpx; font-weight: 600; color: #5A6B88; }
+.bank-cnt { font-size: 22rpx; color: #9AA3B8; }
+.bank-topic { display: flex; align-items: center; padding: 20rpx 12rpx; background: #fff; }
+.bank-tname { flex: 1; font-size: 26rpx; color: #1E2A4A; }
+.bank-tcnt { font-size: 22rpx; color: #2F5FD0; }
+/* 知识点展开后的题目列表 */
+.bank-tblk { background: #fff; border-bottom: 1rpx solid #F1F4FA; }
+.bank-tblk:last-child { border-bottom: none; }
+.bank-qlist { background: #FAFBFE; }
+.bank-qitem { display: flex; flex-direction: column; padding: 14rpx 12rpx 14rpx 28rpx; border-top: 1rpx dashed #E9EDF6; }
+.bank-qtext { font-size: 26rpx; color: #33415E; line-height: 1.55; }
+.bank-qmeta { margin-top: 4rpx; font-size: 22rpx; color: #9AA3B8; }
+/* 章 → 小节 → 知识点 三级目录 */
+.bank-section { margin-top: 4rpx; }
+.bank-sec { display: flex; align-items: center; padding: 12rpx 0 12rpx 28rpx; }
+.bank-arrow.sm { width: 24rpx; font-size: 26rpx; }
+.bank-secname { flex: 1; margin-left: 4rpx; font-size: 26rpx; font-weight: 600; color: #6B7693; }
+.bank-seccnt { font-size: 22rpx; color: #9AA3B8; }
+.bank-topics { padding-left: 28rpx; }
+.bank-empty { text-align: center; color: #9AA3B8; font-size: 24rpx; padding: 40rpx 0; }
+
+/* 我的薄弱 + 题干命中 */
+.bank-weak { display: flex; flex-wrap: wrap; align-items: center; gap: 8rpx; margin-top: 10rpx; }
+.bank-weak-title { font-size: 22rpx; color: #7C8698; }
+.bank-weak-item { font-size: 22rpx; color: #A6621A; background: #FDF0DF; padding: 6rpx 16rpx; border-radius: 999rpx; }
+.bank-qhit-title { margin-top: 14rpx; font-size: 24rpx; color: #2F5FD0; }
+.bank-qhit { padding: 16rpx 0; border-bottom: 1rpx solid #F1F4FA; }
+.bank-qhit-text { font-size: 26rpx; color: #1E2A4A; line-height: 1.5; }
+.bank-qhit-meta { margin-top: 6rpx; font-size: 22rpx; color: #9AA3B8; }
+
+/* 复述历史（网页版） */
+.rec-toggle { margin-top: 12rpx; font-size: 24rpx; color: #2F5FD0; text-align: center; padding: 10rpx 0; background: #F0F5FF; border-radius: 8rpx; }
+.rec-history { margin-top: 12rpx; border-top: 1rpx solid #EEF1F7; padding-top: 12rpx; }
+.rec-h-item { padding: 12rpx 0; border-bottom: 1rpx dashed #EEF1F7; }
+.rec-h-item:last-child { border-bottom: none; }
+.rec-h-head { font-size: 22rpx; color: #7C8698; margin-bottom: 6rpx; }
+.rec-h-text { font-size: 26rpx; color: #1E2A4A; line-height: 1.6; background: #FAFBFE; padding: 12rpx 16rpx; border-radius: 8rpx; }
+
+/* 批量清空 */
+.clear-row { display: flex; gap: 20rpx; margin-top: 20rpx; padding-top: 20rpx; border-top: 1rpx solid #EEF1F7; }
+.btn-ghost { flex: 1; text-align: center; font-size: 26rpx; color: #4A5478; padding: 20rpx 0; background: #F0F2F8; border-radius: 12rpx; }
+.btn-danger { flex: 1; text-align: center; font-size: 26rpx; color: #FFFFFF; padding: 20rpx 0; background: #C33B31; border-radius: 12rpx; }
+.topic-picker { margin-top: 16rpx; background: #FAFBFE; border-radius: 12rpx; padding: 12rpx; }
+.tp-item { display: flex; align-items: center; justify-content: space-between; padding: 16rpx 20rpx; border-bottom: 1rpx solid #EEF1F7; }
+.tp-item:last-child { border-bottom: none; }
+.tp-info { flex: 1; min-width: 0; }
+.tp-name { font-size: 28rpx; color: #1B2340; font-weight: 500; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tp-meta { font-size: 22rpx; color: #7C8698; margin-top: 4rpx; }
+.tp-del { font-size: 24rpx; color: #C33B31; padding: 8rpx 20rpx; background: #FFEAE8; border-radius: 8rpx; flex-shrink: 0; margin-left: 16rpx; }
+.tp-empty { text-align: center; font-size: 24rpx; color: #9AA3B8; padding: 20rpx; }
+
+/* 交互与状态：按下反馈 / 状态圆点 / 空状态图形 */
+.hover-btn { opacity: 0.85; }
+.hover-card { opacity: 0.9; }
+.hover-link { opacity: 0.65; }
+
+.status-dot {
+  display: inline-block;
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 50%;
+  margin-right: 8rpx;
+  vertical-align: middle;
+  background: #9AA3B8;
+}
+.status-dot.ok { background: #1E9E6A; }
+.status-dot.no { background: #C33B31; }
+.status-dot.warn { background: #A6621A; }
+
+.mode-banner .status-dot { width: 10rpx; height: 10rpx; margin-right: 10rpx; }
+.mode-banner.mock .status-dot { background: #A6621A; }
+.mode-banner.real .status-dot { background: #1E9E6A; }
+
+.badge-real .status-dot,
+.badge-demo .status-dot { width: 10rpx; height: 10rpx; margin-right: 6rpx; }
+
+.empty-state { text-align: center; padding: 16rpx 0 8rpx; }
+.empty-graphic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 104rpx;
+  height: 104rpx;
+  margin: 8rpx auto 20rpx;
+  border: 2rpx dashed #C6D4F2;
+  border-radius: 24rpx;
+  background: #EAF1FF;
+}
+.empty-line { width: 52rpx; height: 6rpx; margin: 4rpx 0; border-radius: 6rpx; background: #B9C9EF; }
+.empty-line.short { width: 32rpx; }

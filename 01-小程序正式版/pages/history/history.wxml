@@ -1,0 +1,109 @@
+<view class="container">
+  <view class="mode-banner {{modeClass}}">{{modeLabel}}</view>
+  <view class="title">学习记录</view>
+  <view class="subtitle">回讲与诊断的每一次练习，都在这里</view>
+
+  <block wx:if="{{records.length === 0}}">
+    <view class="card empty">
+      <text>还没有记录。先去问一道题。</text>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="stats-card" wx:if="{{stats}}">
+      <view class="stats-title">学习小结</view>
+      <view class="stats-row">
+        <view class="stat-item">
+          <text class="stat-num">{{stats.total}}</text>
+          <text class="stat-label">练习题数</text>
+        </view>
+        <view class="stat-item">
+          <text class="stat-num">{{stats.avgRetry}}</text>
+          <text class="stat-label">平均重试</text>
+        </view>
+        <view class="stat-item">
+          <text class="stat-num">{{stats.firstTryRate}}%</text>
+          <text class="stat-label">一次通过率</text>
+        </view>
+      </view>
+
+      <view class="chart-block">
+        <view class="chart-title">高频卡点</view>
+        <view class="bar-row" wx:for="{{stats.stuckBars}}" wx:key="label">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track">
+            <view class="bar-fill stuck" style="width: {{item.pct}}%"></view>
+          </view>
+          <text class="bar-count">{{item.count}}</text>
+        </view>
+      </view>
+
+      <view class="chart-block">
+        <view class="chart-title">最近练习 · 重试次数</view>
+        <view class="bar-row" wx:for="{{stats.retryBars}}" wx:key="label">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track">
+            <view class="bar-fill retry" style="width: {{item.pct}}%"></view>
+          </view>
+          <text class="bar-count">{{item.count}}</text>
+        </view>
+      </view>
+      <view class="chart-block" wx:if="{{stats.topicBars.length}}">
+        <view class="chart-title">最费劲的知识点 · 累计重试</view>
+        <view class="bar-row" wx:for="{{stats.topicBars}}" wx:key="label">
+          <text class="bar-label">{{item.label}}</text>
+          <view class="bar-track">
+            <view class="bar-fill stuck" style="width: {{item.pct}}%"></view>
+          </view>
+          <text class="bar-count">{{item.count}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="card" wx:for="{{records}}" wx:key="time">
+      <view class="rec-head">
+        <text class="rec-subject">{{item.subject}}</text>
+        <text class="rec-time">{{item.timeText}}</text>
+      </view>
+      <view class="rec-question">{{item.question}}</view>
+      <view class="rec-stuck" wx:if="{{item.source === 'diagnose'}}">
+        知识点：{{item.topic}} · {{item.correct ? '答对' : '答错'}}
+      </view>
+      <view class="rec-stuck" wx:if="{{item.source === 'diagnose' && !item.correct}}">正确答案：{{item.expected}}</view>
+      <view class="rec-stuck" wx:if="{{item.stuck && item.source !== 'diagnose'}}">卡点：{{item.stuck}}</view>
+      <view class="rec-meta" wx:if="{{item.source !== 'diagnose'}}">
+        讲回来 {{item.total}} 问，重试 {{item.retryCount}} 次
+      </view>
+      <view wx:if="{{item.answers && item.answers.length}}" class="rec-toggle" data-idx="{{index}}" bindtap="toggleRec">
+        {{expandedIdx === index ? '收起复述历史' : '查看复述历史（' + item.answers.length + ' 条）'}}
+      </view>
+      <view wx:if="{{expandedIdx === index && item.answers}}" class="rec-history">
+        <view class="rec-h-item" wx:for="{{item.answers}}" wx:for-item="a" wx:key="t">
+          <view class="rec-h-head">
+            <text>第 {{a.q + 1}} 问 · {{a.pass ? '✓ 通过' : (a.manual ? '手动通过' : '未通过')}}</text>
+          </view>
+          <view class="rec-h-text">{{a.text}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="clear-row">
+      <view class="btn-ghost" bindtap="toggleTopicPicker">
+        {{showTopicPicker ? '收起选择' : '按知识点清空（' + topicGroups.length + '）'}}
+      </view>
+      <view class="btn-danger" bindtap="onClear">全部清空</view>
+    </view>
+    <view wx:if="{{showTopicPicker && topicGroups.length}}" class="topic-picker">
+      <view class="tp-item" wx:for="{{topicGroups}}" wx:key="tid">
+        <view class="tp-info">
+          <view class="tp-name">{{item.name}}</view>
+          <view class="tp-meta">{{item.count}} 条 · 累计重试 {{item.retry}} 次</view>
+        </view>
+        <view class="tp-del" data-tid="{{item.tid}}" data-name="{{item.name}}" bindtap="onClearByTopic">清空</view>
+      </view>
+    </view>
+    <view wx:if="{{showTopicPicker && !topicGroups.length}}" class="tp-empty">没有按知识点分类的记录</view>
+  </block>
+
+  <view class="btn-ghost" bindtap="onHome">回首页</view>
+</view>

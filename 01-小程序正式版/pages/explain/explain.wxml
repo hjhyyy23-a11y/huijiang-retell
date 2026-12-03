@@ -1,0 +1,87 @@
+<view class="container">
+  <view class="mode-banner {{modeClass}}">{{modeLabel}}</view>
+  <view wx:if="{{redo && !loading}}" class="redo-tip">
+    <text>{{redoNotice || '刚才没讲下来，这一块再看一遍。看不懂就停在这里，不要往下走。'}}</text>
+    <view wx:if="{{redoNotice}}" class="redo-skip" bindtap="onSkipExplain">我已经懂了，直接重讲</view>
+  </view>
+
+  <block wx:if="{{loading}}">
+    <view class="card">
+      <text class="label">正在只讲你卡的那一步…</text>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="progress-bar" wx:if="{{!finished}}">
+      <text class="progress-text">{{progress}}</text>
+      <text class="quit" bindtap="onQuit">退出本题</text>
+    </view>
+
+    <block wx:if="{{!finished}}">
+      <view class="question-bar" wx:if="{{question}}">
+        <text class="question-bar-text">{{question}}</text>
+      </view>
+      <view class="knowledge-card" wx:if="{{knowledgeCard}}">
+        <text class="kc-tag">知识点回顾</text>
+        <text class="kc-title">{{knowledgeCard.title}}</text>
+        <text class="kc-body">{{knowledgeCard.body}}</text>
+      </view>
+      <view class="card">
+        <view class="block-title">{{blocks[current].title}}</view>
+        <text class="block-content">{{blocks[current].content}}</text>
+      </view>
+
+      <!-- 演示题专用：函数图像互动（f(x)=x²−2x+3，拖动 L、R 看区间变化） -->
+      <view class="card fig-card" wx:if="{{isFuncDemo}}">
+        <view class="fig-head">
+          <text class="label">函数图像互动 · 演示</text>
+        </view>
+        <view class="fig-formula">y = x² − 2x + 3</view>
+        <canvas type="2d" id="funcCanvas" class="fig-canvas"></canvas>
+        <view class="fig-readout">
+          <view class="fig-line">{{figLine1}}</view>
+          <view class="fig-line" wx:if="{{figLine2}}">{{figLine2}}</view>
+          <view class="fig-line fig-line-muted" wx:if="{{figReasonLine}}">{{figReasonLine}}</view>
+          <view class="fig-line fig-line-strong">{{figRangeLine}}</view>
+        </view>
+        <view class="fig-slider">
+          <slider class="fig-slider-ctl" min="-1" max="4" step="0.5" value="{{figL}}" activeColor="#5BFFA8" backgroundColor="#1F3355" block-size="24" data-key="figL" bindchanging="onFigChange" bindchange="onFigChange" />
+          <text class="fig-val">{{figLVal}}</text>
+        </view>
+        <view class="fig-slider">
+          <slider class="fig-slider-ctl" min="-1" max="4" step="0.5" value="{{figR}}" activeColor="#5BFFA8" backgroundColor="#1F3355" block-size="24" data-key="figR" bindchanging="onFigChange" bindchange="onFigChange" />
+          <text class="fig-val">{{figRVal}}</text>
+        </view>
+      </view>
+
+      <!-- 延伸学习：点一下复制 B 站讲解链接；videoUrl 为空时整张卡隐藏 -->
+      <view wx:if="{{videoUrl}}" class="card ext-card" bindtap="onCopyVideo">
+        <view class="ext-head">
+          <text class="ext-title">延伸学习 · 看 3 分钟讲解</text>
+          <text class="ext-action">复制链接 ›</text>
+        </view>
+        <text class="ext-desc">点一下复制 B 站短视频链接，到浏览器粘贴打开</text>
+      </view>
+
+      <view class="nav-row">
+        <view class="nav-btn {{current === 0 ? 'off' : ''}}" bindtap="onPrev">← 上一块</view>
+        <view class="nav-btn primary" bindtap="onNext">下一块 →</view>
+      </view>
+
+      <view class="tip">看不懂就停在这里，不要往下走。</view>
+    </block>
+
+    <block wx:else>
+      <view class="card">
+        <view class="block-title">讲完了</view>
+        <text class="block-content">现在换你讲一遍。讲得出来，才算真会。</text>
+      </view>
+
+      <view class="btn-primary" bindtap="onStartRecall">
+        我来讲一遍
+      </view>
+
+      <view class="tip">这一关不能跳过。跳过等于白学。</view>
+    </block>
+  </block>
+</view>

@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/topics/topics"
+  ],
+  "window": {
+    "navigationBarTitleText": "回讲 ReTell",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5F6FA"
+  },
+  "style": "v2"
+}

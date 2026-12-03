@@ -1,0 +1,85 @@
+<view class="container">
+  <view class="mode-banner {{modeClass}}">{{modeLabel}}</view>
+  <block wx:if="{{loading}}">
+    <view class="card">
+      <text class="label">正在准备问题…</text>
+    </view>
+  </block>
+
+  <block wx:elif="{{allDone}}">
+    <view class="card done-card">
+      <view class="done-title">这一关过了</view>
+      <text class="done-text">能讲出来，才叫学会了。今天这道题，你拿下了。</text>
+    </view>
+    <view class="btn-primary" bindtap="onRestart">再问一道</view>
+    <view class="btn-ghost" bindtap="onHistory">看学习记录</view>
+  </block>
+
+  <block wx:else>
+    <view class="progress-bar">
+      <text class="progress-text">第 {{qIndex + 1}} / {{questions.length}} 问</text>
+      <text class="quit" bindtap="onQuit">退出本题</text>
+    </view>
+
+    <view class="card">
+      <view class="block-title">{{questions[qIndex].q}}</view>
+
+      <view class="howto">
+        <view class="howto-head" bindtap="onToggleHow">
+          <text class="howto-title">怎么讲</text>
+          <text class="howto-toggle">{{howOpen ? '收起' : '展开'}}</text>
+        </view>
+        <view wx:if="{{howOpen}}" class="howto-body">
+          <view class="howto-step"><text class="howto-num">①</text><text class="howto-txt">这题要求什么</text></view>
+          <view class="howto-step"><text class="howto-num">②</text><text class="howto-txt">我卡在哪一步</text></view>
+          <view class="howto-step"><text class="howto-num">③</text><text class="howto-txt">关键那一步怎么做</text></view>
+          <view class="howto-step"><text class="howto-num">④</text><text class="howto-txt">结果是多少</text></view>
+          <view wx:if="{{curPoints.length}}" class="howto-line">{{curPassLine}}</view>
+          <view wx:if="{{curPoints.length}}" class="howto-list-title">要点清单（只列方向，不列原词）</view>
+          <view wx:for="{{curPoints}}" wx:key="*this" class="howto-point">
+            <text class="howto-num">{{index + 1}}</text>
+            <text class="howto-txt">{{item}}</text>
+          </view>
+        </view>
+      </view>
+
+      <textarea
+        class="textarea"
+        placeholder="用你自己的话讲一遍，不要只写答案"
+        value="{{answer}}"
+        bindinput="onInput"
+        maxlength="500"
+      ></textarea>
+    </view>
+
+    <view wx:if="{{feedback}}" class="feedback {{passed ? 'ok' : 'no'}}">
+      {{feedback}}
+    </view>
+
+    <view wx:if="{{pointResult}}" class="point-result {{pointResult.pass ? 'ok' : 'no'}}">
+      <view class="point-result-head">讲到 {{pointResult.hitCount}}/{{pointResult.total}} 个要点</view>
+      <view wx:if="{{pointResult.note}}" class="point-result-line">{{pointResult.note}}</view>
+    </view>
+
+    <view wx:if="{{hint && !passed}}" class="hint">提示：{{hint}}</view>
+
+    <view wx:if="{{showDemo && !passed}}" class="demo">
+      <text class="demo-label">可以试着这样说：</text>
+      <text class="demo-text">{{questions[qIndex].demo}}</text>
+      <view class="demo-btn" bindtap="onUseDemo">照这句填进去，再改成我自己的话</view>
+    </view>
+    <view wx:if="{{!showDemo && !passed}}" class="demo-link" bindtap="onShowDemo">不会说？看一句示范</view>
+
+    <view class="judge-tip">AI 判定只做辅助引导，不是绝对评分。讲清楚了可以手动标记通过。</view>
+
+    <view class="nav-row">
+      <view class="nav-btn {{qIndex === 0 ? 'off' : ''}}" bindtap="onPrev">← 上一问</view>
+      <view wx:if="{{!passed}}" class="nav-btn primary" bindtap="onSubmit">提交</view>
+      <view wx:else class="nav-btn primary" bindtap="onNext">下一问 →</view>
+    </view>
+
+    <view wx:if="{{!passed}}" class="manual-pass" bindtap="onManualPass">我认为我讲清楚了，手动标记通过</view>
+
+    <view class="tip">讲不出来，就是这里没懂。回去再看一遍。</view>
+  </block>
+</view>

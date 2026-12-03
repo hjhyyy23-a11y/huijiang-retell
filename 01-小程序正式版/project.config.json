@@ -1,0 +1,20 @@
+{
+  "description": "回讲 ReTell - 讲不回来，就是没懂",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true
+  },
+  "compileType": "miniprogram",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "libVersion": "3.0.0",
+  "appid": "<YOUR_APPID>",
+  "projectname": "wentui",
+  "condition": {}
+}

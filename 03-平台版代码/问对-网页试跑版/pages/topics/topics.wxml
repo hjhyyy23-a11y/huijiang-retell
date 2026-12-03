@@ -1,0 +1,198 @@
+<view class="page">
+  <!-- 目录 -->
+  <block wx:if="{{view === 'catalog'}}">
+    <view class="head">
+      <view class="title">题库目录</view>
+      <view class="sub">{{total}} 道题 · {{topicCount}} 个知识点 · 自由选择 + 自适应诊断</view>
+    </view>
+
+    <view wx:if="{{saved}}" class="resume-card">
+      <view class="resume-title">有一份未完成的诊断</view>
+      <view class="resume-sub">{{saved.label}} · 已答 {{saved.answered}} 题</view>
+      <view class="resume-actions">
+        <view class="btn primary sm" hover-class="hover-btn" bindtap="onResume">继续</view>
+        <view class="btn sm" hover-class="hover-btn" bindtap="onDiscardSaved">放弃存档</view>
+      </view>
+    </view>
+
+    <view class="search-wrap">
+      <input class="search" placeholder="搜名称、描述或章节，如：对数、旋转" value="{{keyword}}" bindinput="onInput" confirm-type="search" />
+      <view wx:if="{{keyword}}" class="clear" hover-class="hover-btn" bindtap="onClear">×</view>
+    </view>
+
+    <view class="filter-row">
+      <view wx:for="{{stages}}" wx:key="k" class="chip {{stage === item.k ? 'on' : ''}}" hover-class="hover-btn" data-k="{{item.k}}" bindtap="onStage">{{item.l}}</view>
+      <view class="random-btn" hover-class="hover-btn" bindtap="onRandom">随机抽题</view>
+    </view>
+
+    <view class="limit-row">
+      <text class="limit-label">题量上限</text>
+      <input class="limit-input" type="number" value="{{limit}}" bindblur="onLimit" bindconfirm="onLimit" />
+      <text class="limit-tip">每次可测 8–30 题；每个知识点最多测 3 题，没测到的会标成「未测」</text>
+    </view>
+
+    <view class="rule-card">
+      每个知识点最多测 3 题：全对算「已掌握」；中途答错、最后答对算「不稳」；连错 2 题或最后仍错算「薄弱」，并回溯同一章的先修。
+    </view>
+
+    <view wx:if="{{weak.length}}" class="weak-row">
+      <text class="weak-title">我的薄弱</text>
+      <view wx:for="{{weak}}" wx:key="id" class="weak-item" hover-class="hover-btn" data-tid="{{item.id}}" bindtap="onWeak">{{item.name}} · 重试{{item.retry}}</view>
+    </view>
+
+    <view class="hit">{{keyword ? '找到' : '共'}} {{hitCount}} 个知识点</view>
+
+    <view wx:if="{{qHits.length}}" class="qhit-block">
+      <view class="qhit-title">题干命中 {{qHits.length}} 道（点一下直接做）</view>
+      <view wx:for="{{qHits}}" wx:key="id" class="qhit" hover-class="hover-card" data-id="{{item.id}}" bindtap="onPickQuestion">
+        <view class="qhit-text">{{item.text}}</view>
+        <view class="qhit-meta">{{item.topic}} · {{item.meta}}</view>
+      </view>
+    </view>
+
+    <view wx:for="{{volumes}}" wx:for-item="vol" wx:key="name" class="vol">
+      <view class="vol-head" hover-class="hover-card" data-vol="{{vol.name}}" bindtap="onVolToggle">
+        <text class="arrow {{vol.open ? 'open' : ''}}">›</text>
+        <text class="vol-name">{{vol.name}}</text>
+        <text class="vol-count">{{vol.count}} 个知识点</text>
+      </view>
+      <block wx:if="{{vol.open}}">
+        <view wx:for="{{vol.chapters}}" wx:for-item="ch" wx:key="key" class="chap">
+          <view class="chap-head">
+            <view class="chap-title">{{ch.label}}</view>
+            <view class="chapter-btn" hover-class="hover-btn" data-key="{{ch.key}}" bindtap="onChapterTarget">以整章为目标</view>
+          </view>
+          <view wx:for="{{ch.topics}}" wx:for-item="t" wx:key="id" class="tblk">
+            <view class="topic">
+              <view class="topic-main" hover-class="hover-card" data-tid="{{t.id}}" bindtap="onPick">
+                <text class="tname">{{t.name}}</text>
+                <text class="tmeta">{{t.section}} · {{t.count}} 题 · {{t.qopen ? '收起' : '自由选题'}}</text>
+              </view>
+              <view class="target-btn" hover-class="hover-btn" data-tid="{{t.id}}" bindtap="onTarget">选为目标</view>
+            </view>
+            <view wx:if="{{t.qopen}}" class="qlist">
+              <view wx:for="{{t.qs}}" wx:for-item="q" wx:key="id" class="qitem" hover-class="hover-card" data-id="{{q.id}}" bindtap="onPickQuestion">
+                <text class="qitem-text">{{q.text}}</text>
+                <text class="qitem-meta">{{q.meta}}</text>
+              </view>
+            </view>
+          </view>
+        </view>
+      </block>
+    </view>
+
+    <view wx:if="{{!volumes.length}}" class="empty">
+      <view class="empty-graphic">
+        <view class="empty-line"></view>
+        <view class="empty-line short"></view>
+      </view>
+      <view>没有匹配的知识点，换个关键词或学段试试</view>
+    </view>
+  </block>
+
+  <!-- 诊断答题 -->
+  <block wx:elif="{{view === 'practice' && practice}}">
+    <view class="practice-top">
+      <view class="btn sm" hover-class="hover-btn" bindtap="onFinishEarly">结束并查看结果</view>
+      <text class="progress-text">已答 {{practice.asked}} / {{practice.limit}} 题</text>
+    </view>
+    <view class="progress"><view class="progress-bar" style="width: {{practice.percent}}%"></view></view>
+    <view class="session-label">目标：{{sessionLabel}}</view>
+
+    <view class="practice-topic">{{practice.topicName}}</view>
+    <view class="practice-chapter">{{practice.chapter}}</view>
+    <view class="practice-reason">{{practice.reason}}（第 {{practice.attemptNo}} / 3 题）</view>
+
+    <view class="question-card">
+      <view class="question-prompt">{{practice.prompt}}</view>
+
+      <block wx:if="{{practice.type === 'choice'}}">
+        <view wx:for="{{practice.choices}}" wx:key="key" class="choice {{practice.answered && practice.picked === item.key ? 'picked' : ''}}" hover-class="hover-card" data-key="{{item.key}}" bindtap="onChoice">
+          <text class="choice-key">{{item.key}}</text>
+          <text class="choice-text">{{item.text}}</text>
+        </view>
+      </block>
+
+      <block wx:elif="{{practice.type === 'self'}}">
+        <view class="self-tip">这道题自己判断：能独立完成就算对。</view>
+        <view class="answer-actions">
+          <view class="btn primary" hover-class="hover-btn" data-v="yes" bindtap="onSelf">我会做</view>
+          <view class="btn" hover-class="hover-btn" data-v="no" bindtap="onSelf">还不会</view>
+        </view>
+      </block>
+
+      <block wx:else>
+        <input class="answer-input" placeholder="{{practice.type === 'numeric' ? '多个答案用逗号隔开' : '输入简短答案'}}" value="{{answerInput}}" disabled="{{practice.answered}}" bindinput="onAnswerInput" bindconfirm="onSubmit" />
+        <view class="btn primary submit" hover-class="hover-btn" bindtap="onSubmit">提交</view>
+      </block>
+    </view>
+
+    <view wx:if="{{practice.answered}}" class="feedback-card">
+      <view class="verdict {{practice.correct ? 'ok' : 'no'}}"><text class="status-dot {{practice.correct ? 'ok' : 'no'}}"></text>{{practice.correct ? '答对了' : '答错了'}}</view>
+      <view class="ref-answer">正确答案：{{practice.expected}}</view>
+      <view wx:if="{{practice.explanation}}" class="explain">解析：{{practice.explanation}}</view>
+      <view wx:if="{{practice.verdictLabel}}" class="topic-verdict">这个知识点判为：<text class="tag {{practice.verdictClass}}">{{practice.verdictLabel}}</text></view>
+      <view wx:if="{{practice.canExplain}}" class="explain-link" hover-class="hover-link" data-tid="{{practice.topicId}}" bindtap="onExplainTopic">这个点还没通？进入讲解与复述 ›</view>
+      <view class="btn primary next" hover-class="hover-btn" bindtap="onNext">{{practice.nextLabel}}</view>
+    </view>
+  </block>
+
+  <!-- 结果 -->
+  <block wx:elif="{{view === 'result' && result}}">
+    <view class="head">
+      <view class="title">诊断结果</view>
+      <view class="sub">{{result.label}}</view>
+    </view>
+    <view class="result-summary">已答 {{result.answered}} 题 · 正确 {{result.correct}} 题 · 正确率 {{result.accuracy}}%</view>
+
+    <view class="stat-grid">
+      <view wx:for="{{result.stats}}" wx:key="label" class="stat {{item.cls}}">
+        <view class="stat-num">{{item.count}}</view>
+        <view class="stat-label">{{item.label}}</view>
+      </view>
+    </view>
+    <view wx:if="{{result.inferredMastered}}" class="inferred-tip">其中 {{result.inferredMastered}} 个是由「已掌握」向上推断出的先修点。</view>
+
+    <view wx:if="{{result.next}}" class="next-card">
+      <view class="next-title">先打通：{{result.next.name}}</view>
+      <view class="next-sub">诊断判为「{{result.next.label}}」。带着这道题去讲解，讲完必须复述，复述过关才算学会。</view>
+      <view class="btn primary" hover-class="hover-btn" data-tid="{{result.next.id}}" bindtap="onExplainTopic">进入讲解与复述</view>
+    </view>
+
+    <view class="result-actions">
+      <view class="btn" hover-class="hover-btn" bindtap="onBackCatalog">返回目录</view>
+      <view class="btn primary" hover-class="hover-btn" bindtap="onRetry">再测一次</view>
+    </view>
+
+    <view wx:if="{{result.path.length}}" class="result-card">
+      <view class="card-title">学习路径（从低年级到高年级）</view>
+      <view class="card-sub">先补前面的先修，再回到薄弱的点。</view>
+      <view wx:for="{{result.path}}" wx:key="id" class="path-row">
+        <text class="path-index">{{index + 1}}</text>
+        <view class="path-main">
+          <view><text class="path-name">{{item.name}}</text><text class="tag {{item.weak ? 'weak' : 'untested'}}">{{item.weak ? '薄弱' : '待补'}}</text></view>
+          <view class="path-meta">{{item.grade}} · {{item.chapter}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="result-card">
+      <view class="card-title">逐点明细</view>
+      <block wx:for="{{result.groups}}" wx:for-item="group" wx:key="status">
+        <view class="group-title"><text class="tag {{group.cls}}">{{group.label}}</text><text class="group-count">{{group.items.length}} 个</text></view>
+        <view wx:for="{{group.items}}" wx:for-item="it" wx:key="id" class="detail-row">
+          <view class="detail-main">
+            <text class="detail-name">{{it.name}}</text>
+            <text wx:if="{{it.inferred}}" class="tag mastered">推断</text>
+            <view class="detail-chapter">{{it.chapter}}</view>
+          </view>
+          <view class="detail-right">
+            <text wx:for="{{it.attempts}}" wx:for-item="a" wx:key="questionId" class="dot {{a.correct ? 'ok' : 'no'}}">{{a.correct ? '✓' : '✗'}}</text>
+            <text class="attempt-text">{{it.attemptText}}</text>
+          </view>
+          <view wx:if="{{(group.status === 'weak' || group.status === 'shaky') && !it.inferred}}" class="detail-go" hover-class="hover-btn" data-tid="{{it.id}}" bindtap="onExplainTopic">去讲解</view>
+        </view>
+      </block>
+    </view>
+  </block>
+</view>

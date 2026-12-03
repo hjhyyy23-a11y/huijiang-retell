@@ -1,0 +1,305 @@
+/* 学习记录页 · 深夜专注（与首页同一套色板）
+   深蓝暗场 #050A14 + 荧光绿 #5BFFA8；仅页面级样式。 */
+
+page {
+  background-color: #050A14;
+  color: #E6F0FF;
+}
+
+.container {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 36rpx 36rpx 80rpx;
+  background-color: #050A14;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(91, 255, 168, 0.045) 0, rgba(91, 255, 168, 0.045) 1rpx, transparent 1rpx, transparent 68rpx),
+    repeating-linear-gradient(0deg, rgba(91, 255, 168, 0.045) 0, rgba(91, 255, 168, 0.045) 1rpx, transparent 1rpx, transparent 68rpx),
+    radial-gradient(130% 72% at 50% -12%, #17294A 0%, #0B1529 52%, #050A14 100%);
+}
+
+/* 复用全局类的暗色覆盖 */
+.card {
+  background: linear-gradient(180deg, #12203A, #0E1930);
+  border: 1rpx solid rgba(91, 255, 168, 0.16);
+  border-radius: 28rpx;
+  padding: 30rpx;
+  margin-bottom: 24rpx;
+  box-shadow: inset 0 1rpx 0 rgba(255, 255, 255, 0.05), 0 28rpx 60rpx rgba(0, 0, 0, 0.45);
+}
+
+.title {
+  font-size: 44rpx;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  color: #E6F0FF;
+  margin-bottom: 8rpx;
+}
+
+.subtitle {
+  font-size: 24rpx;
+  color: #8FA6C9;
+  letter-spacing: 0.06em;
+  margin-bottom: 32rpx;
+}
+
+.mode-banner {
+  text-align: center;
+  font-size: 22rpx;
+  font-weight: 600;
+  padding: 12rpx 0;
+  margin-bottom: 24rpx;
+  border-radius: 999rpx;
+  letter-spacing: 0.04em;
+}
+
+.mode-banner.mock {
+  background: rgba(255, 186, 92, 0.10);
+  color: #FFC97A;
+  border: 1rpx solid rgba(255, 186, 92, 0.35);
+}
+
+.mode-banner.real {
+  background: rgba(91, 255, 168, 0.10);
+  color: #5BFFA8;
+  border: 1rpx solid rgba(91, 255, 168, 0.4);
+}
+
+.empty {
+  text-align: center;
+  color: #7C90B4;
+  font-size: 28rpx;
+  padding: 60rpx 32rpx;
+}
+
+.rec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14rpx;
+}
+
+.rec-subject {
+  font-size: 24rpx;
+  color: #5BFFA8;
+  background: rgba(91, 255, 168, 0.12);
+  border: 1rpx solid rgba(91, 255, 168, 0.28);
+  padding: 6rpx 18rpx;
+  border-radius: 100rpx;
+}
+
+.rec-time {
+  font-size: 24rpx;
+  color: #7C90B4;
+}
+
+.rec-question {
+  font-size: 30rpx;
+  color: #DCE8FA;
+  line-height: 1.7;
+  margin-bottom: 12rpx;
+}
+
+.rec-stuck {
+  font-size: 26rpx;
+  color: #9FB6D6;
+  margin-bottom: 10rpx;
+}
+
+.rec-meta {
+  font-size: 24rpx;
+  color: #7C90B4;
+}
+
+/* 学情小结图表 */
+.stats-card {
+  background: linear-gradient(180deg, #12203A, #0E1930);
+  border: 1rpx solid rgba(91, 255, 168, 0.16);
+  border-radius: 28rpx;
+  padding: 28rpx;
+  margin-bottom: 20rpx;
+  box-shadow: inset 0 1rpx 0 rgba(255, 255, 255, 0.05), 0 28rpx 60rpx rgba(0, 0, 0, 0.45);
+}
+.stats-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #E6F0FF;
+  margin-bottom: 20rpx;
+}
+.stats-row {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 24rpx;
+}
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.stat-num {
+  font-size: 44rpx;
+  font-weight: 700;
+  color: #5BFFA8;
+  line-height: 1.2;
+}
+.stat-label {
+  font-size: 22rpx;
+  color: #7C90B4;
+  margin-top: 6rpx;
+}
+.chart-block {
+  margin-top: 20rpx;
+}
+.chart-title {
+  font-size: 26rpx;
+  color: #8FA6C9;
+  margin-bottom: 14rpx;
+}
+.bar-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+.bar-label {
+  width: 180rpx;
+  font-size: 24rpx;
+  color: #9FB6D6;
+  flex-shrink: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.bar-track {
+  flex: 1;
+  height: 24rpx;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 100rpx;
+  overflow: hidden;
+  margin: 0 14rpx;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 100rpx;
+}
+.bar-fill.stuck {
+  background: linear-gradient(90deg, #FFC97A, #FF9E5C);
+}
+.bar-fill.retry {
+  background: linear-gradient(90deg, #5BFFA8, #3FE2C0);
+}
+.bar-count {
+  width: 50rpx;
+  text-align: right;
+  font-size: 24rpx;
+  color: #8FA6C9;
+  flex-shrink: 0;
+}
+
+/* 复述历史 */
+.rec-toggle {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: #5BFFA8;
+  text-align: center;
+  padding: 10rpx 0;
+  background: rgba(91, 255, 168, 0.08);
+  border: 1rpx solid rgba(91, 255, 168, 0.18);
+  border-radius: 8rpx;
+}
+.rec-history {
+  margin-top: 12rpx;
+  border-top: 1rpx solid rgba(255, 255, 255, 0.08);
+  padding-top: 12rpx;
+}
+.rec-h-item {
+  padding: 12rpx 0;
+  border-bottom: 1rpx dashed rgba(255, 255, 255, 0.08);
+}
+.rec-h-item:last-child { border-bottom: none; }
+.rec-h-head {
+  font-size: 22rpx;
+  color: #7C90B4;
+  margin-bottom: 6rpx;
+}
+.rec-h-text {
+  font-size: 26rpx;
+  color: #DCE8FA;
+  line-height: 1.6;
+  background: #0B1830;
+  padding: 12rpx 16rpx;
+  border-radius: 8rpx;
+}
+
+/* 批量清空 */
+.clear-row {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 20rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid rgba(255, 255, 255, 0.08);
+}
+.btn-ghost {
+  flex: 1;
+  text-align: center;
+  font-size: 26rpx;
+  color: #5BFFA8;
+  padding: 20rpx 0;
+  background: transparent;
+  border: 1rpx solid rgba(91, 255, 168, 0.35);
+  border-radius: 12rpx;
+}
+.btn-danger {
+  flex: 1;
+  text-align: center;
+  font-size: 26rpx;
+  color: #FF9B9B;
+  padding: 20rpx 0;
+  background: rgba(255, 122, 122, 0.12);
+  border: 1rpx solid rgba(255, 122, 122, 0.3);
+  border-radius: 12rpx;
+}
+.topic-picker {
+  margin-top: 16rpx;
+  background: #0B1830;
+  border: 1rpx solid rgba(255, 255, 255, 0.08);
+  border-radius: 12rpx;
+  padding: 12rpx;
+}
+.tp-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 20rpx;
+  border-bottom: 1rpx solid rgba(255, 255, 255, 0.08);
+}
+.tp-item:last-child { border-bottom: none; }
+.tp-info { flex: 1; min-width: 0; }
+.tp-name {
+  font-size: 28rpx;
+  color: #E6F0FF;
+  font-weight: 500;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.tp-meta {
+  font-size: 22rpx;
+  color: #7C90B4;
+  margin-top: 4rpx;
+}
+.tp-del {
+  font-size: 24rpx;
+  color: #FF9B9B;
+  padding: 8rpx 20rpx;
+  background: rgba(255, 122, 122, 0.12);
+  border: 1rpx solid rgba(255, 122, 122, 0.28);
+  border-radius: 8rpx;
+  flex-shrink: 0;
+  margin-left: 16rpx;
+}
+.tp-empty {
+  text-align: center;
+  font-size: 24rpx;
+  color: #7C90B4;
+  padding: 20rpx;
+}

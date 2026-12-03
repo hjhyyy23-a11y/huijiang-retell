@@ -1,0 +1,9 @@
+{
+  "name": "aiRecall",
+  "version": "1.0.0",
+  "description": "AI 复述：生成追问、判定是否讲清",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

@@ -1,0 +1,33 @@
+# 依赖
+node_modules/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地私有配置与密钥
+project.private.config.json
+.env
+.env.*
+*.local
+*.key
+
+# 打包产物、安装包、构建缓存
+06-打包/
+*.zip
+*.exe
+_site/
+
+# 临时截图
+.screenshots/
+*平台测试*.png
+
+# 内部材料与工作区（不公开）
+04-文档/
+AGENTS.md
+回讲-项目总结-20261202.md
+.trae/
+.trae-html-share-packages/
+work/
+retell-deck/

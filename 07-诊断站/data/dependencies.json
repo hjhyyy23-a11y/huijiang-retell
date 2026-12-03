@@ -1,0 +1,2636 @@
+[
+ {
+  "topicId": "cnm_220",
+  "prerequisiteId": "cnm_219",
+  "strength": "hard",
+  "reason": "对象是一元二次方程"
+ },
+ {
+  "topicId": "cnm_221",
+  "prerequisiteId": "cnm_220",
+  "strength": "hard",
+  "reason": "配方后用直接开平方"
+ },
+ {
+  "topicId": "cnm_222",
+  "prerequisiteId": "cnm_221",
+  "strength": "hard",
+  "reason": "求根公式是对一般形式的方程用配方法推导出来的，需要先掌握配方法"
+ },
+ {
+  "topicId": "cnm_223",
+  "prerequisiteId": "cnm_222",
+  "strength": "hard",
+  "reason": "判别式来自求根公式"
+ },
+ {
+  "topicId": "cnm_224",
+  "prerequisiteId": "cnm_219",
+  "strength": "hard",
+  "reason": "对象是一元二次方程"
+ },
+ {
+  "topicId": "cnm_225",
+  "prerequisiteId": "cnm_222",
+  "strength": "hard",
+  "reason": "公式法是解一元二次方程的通用方法，选择解法时需要先掌握公式法"
+ },
+ {
+  "topicId": "cnm_225",
+  "prerequisiteId": "cnm_224",
+  "strength": "hard",
+  "reason": "因式分解法为常用方法"
+ },
+ {
+  "topicId": "cnm_226",
+  "prerequisiteId": "cnm_222",
+  "strength": "hard",
+  "reason": "根与系数的关系可以由求根公式得到，需要先掌握公式法与求根公式"
+ },
+ {
+  "topicId": "cnm_226",
+  "prerequisiteId": "cnm_223",
+  "strength": "soft",
+  "reason": "使用根与系数关系前要先保证方程有实数根，需要根的判别式"
+ },
+ {
+  "topicId": "cnm_227",
+  "prerequisiteId": "cnm_225",
+  "strength": "hard",
+  "reason": "增长率与传播问题要解一元二次方程，需要先会选择合适的解法"
+ },
+ {
+  "topicId": "cnm_228",
+  "prerequisiteId": "cnm_225",
+  "strength": "hard",
+  "reason": "面积与利润问题要解一元二次方程，需要先会选择合适的解法"
+ },
+ {
+  "topicId": "cnm_229",
+  "prerequisiteId": "cnm_219",
+  "strength": "soft",
+  "reason": "与一元二次方程形式对应"
+ },
+ {
+  "topicId": "cnm_230",
+  "prerequisiteId": "cnm_229",
+  "strength": "hard",
+  "reason": "研究y=ax²的图象与性质，需要先理解二次函数的概念"
+ },
+ {
+  "topicId": "cnm_231",
+  "prerequisiteId": "cnm_230",
+  "strength": "hard",
+  "reason": "研究y=a(x-h)²+k的图象要在y=ax²的图象基础上平移，需要先掌握y=ax²的图象与性质"
+ },
+ {
+  "topicId": "cnm_232",
+  "prerequisiteId": "cnm_231",
+  "strength": "hard",
+  "reason": "研究一般式的图象要先配方化为顶点式，需要先掌握顶点式图象的平移规律"
+ },
+ {
+  "topicId": "cnm_232",
+  "prerequisiteId": "cnm_221",
+  "strength": "hard",
+  "reason": "把一般式配方成顶点式要用配方法，需要先掌握配方法"
+ },
+ {
+  "topicId": "cnm_233",
+  "prerequisiteId": "cnm_232",
+  "strength": "hard",
+  "reason": "待定系数法要根据条件选用一般式、顶点式等形式，需要先掌握各种形式的特征"
+ },
+ {
+  "topicId": "cnm_234",
+  "prerequisiteId": "cnm_232",
+  "strength": "hard",
+  "reason": "需要二次函数的图象"
+ },
+ {
+  "topicId": "cnm_234",
+  "prerequisiteId": "cnm_223",
+  "strength": "hard",
+  "reason": "二次函数图象与x轴交点的个数由判别式的符号决定，需要先掌握根的判别式"
+ },
+ {
+  "topicId": "cnm_235",
+  "prerequisiteId": "cnm_232",
+  "strength": "hard",
+  "reason": "求二次函数的最值要先知道顶点坐标，需要先掌握一般式图象的性质"
+ },
+ {
+  "topicId": "cnm_236",
+  "prerequisiteId": "cnm_235",
+  "strength": "hard",
+  "reason": "二次函数的实际应用通常是求最大或最小值，需要先会求二次函数最值"
+ },
+ {
+  "topicId": "cnm_236",
+  "prerequisiteId": "cnm_233",
+  "strength": "hard",
+  "reason": "应用题中要先建立解析式，需要先会用待定系数法求二次函数解析式"
+ },
+ {
+  "topicId": "cnm_238",
+  "prerequisiteId": "cnm_237",
+  "strength": "hard",
+  "reason": "研究反比例函数的图象与性质，需要先理解反比例函数的概念"
+ },
+ {
+  "topicId": "cnm_239",
+  "prerequisiteId": "cnm_238",
+  "strength": "hard",
+  "reason": "理解k的几何意义要借助反比例函数的图象，需要先掌握图象与性质"
+ },
+ {
+  "topicId": "cnm_240",
+  "prerequisiteId": "cnm_237",
+  "strength": "hard",
+  "reason": "待定系数法要先设出反比例函数的解析式，需要先理解反比例函数的概念"
+ },
+ {
+  "topicId": "cnm_241",
+  "prerequisiteId": "cnm_238",
+  "strength": "hard",
+  "reason": "需要反比例函数图象"
+ },
+ {
+  "topicId": "cnm_241",
+  "prerequisiteId": "cnm_219",
+  "strength": "soft",
+  "reason": "联立后可化为二次方程"
+ },
+ {
+  "topicId": "cnm_242",
+  "prerequisiteId": "cnm_240",
+  "strength": "hard",
+  "reason": "反比例函数的应用要先求出解析式，需要先会用待定系数法"
+ },
+ {
+  "topicId": "cnm_243",
+  "prerequisiteId": "cnm_242",
+  "strength": "hard",
+  "reason": "高铁运行中的数量关系可用反比例函数建模，需要先会实际问题与反比例函数"
+ },
+ {
+  "topicId": "cnm_245",
+  "prerequisiteId": "cnm_244",
+  "strength": "hard",
+  "reason": "研究旋转的性质，需要先理解图形旋转的概念"
+ },
+ {
+  "topicId": "cnm_246",
+  "prerequisiteId": "cnm_245",
+  "strength": "hard",
+  "reason": "旋转作图依据旋转的性质确定对应点，需要先掌握旋转的性质"
+ },
+ {
+  "topicId": "cnm_247",
+  "prerequisiteId": "cnm_245",
+  "strength": "hard",
+  "reason": "用旋转变换解决证明和计算问题，需要先掌握旋转的性质"
+ },
+ {
+  "topicId": "cnm_248",
+  "prerequisiteId": "cnm_245",
+  "strength": "hard",
+  "reason": "中心对称是旋转角为180°的特殊旋转，需要先掌握旋转的性质"
+ },
+ {
+  "topicId": "cnm_249",
+  "prerequisiteId": "cnm_248",
+  "strength": "hard",
+  "reason": "关于原点对称的点的坐标规律源于中心对称，需要先理解中心对称"
+ },
+ {
+  "topicId": "cnm_251",
+  "prerequisiteId": "cnm_250",
+  "strength": "hard",
+  "reason": "垂径定理研究圆的弦和直径，需要先理解圆的有关概念"
+ },
+ {
+  "topicId": "cnm_252",
+  "prerequisiteId": "cnm_250",
+  "strength": "hard",
+  "reason": "弧、弦、圆心角的关系研究圆中的元素，需要先理解圆的有关概念"
+ },
+ {
+  "topicId": "cnm_252",
+  "prerequisiteId": "cnm_245",
+  "strength": "hard",
+  "reason": "可借助旋转不变性证明"
+ },
+ {
+  "topicId": "cnm_253",
+  "prerequisiteId": "cnm_252",
+  "strength": "hard",
+  "reason": "需要圆心角与弧的关系"
+ },
+ {
+  "topicId": "cnm_254",
+  "prerequisiteId": "cnm_253",
+  "strength": "hard",
+  "reason": "是圆周角定理的推论"
+ },
+ {
+  "topicId": "cnm_255",
+  "prerequisiteId": "cnm_253",
+  "strength": "hard",
+  "reason": "圆内接四边形对角互补的证明要用圆周角定理，需要先掌握圆周角定理"
+ },
+ {
+  "topicId": "cnm_256",
+  "prerequisiteId": "cnm_250",
+  "strength": "hard",
+  "reason": "弧长研究圆的一部分，需要先理解圆的有关概念"
+ },
+ {
+  "topicId": "cnm_257",
+  "prerequisiteId": "cnm_256",
+  "strength": "hard",
+  "reason": "扇形面积公式与弧长公式有联系，需要先掌握弧长的计算"
+ },
+ {
+  "topicId": "cnm_258",
+  "prerequisiteId": "cnm_257",
+  "strength": "hard",
+  "reason": "圆锥侧面展开图是扇形，需要先会求扇形面积"
+ },
+ {
+  "topicId": "cnm_259",
+  "prerequisiteId": "cnm_250",
+  "strength": "hard",
+  "reason": "点与圆的位置关系要比较点到圆心的距离与半径，需要先理解圆的有关概念"
+ },
+ {
+  "topicId": "cnm_260",
+  "prerequisiteId": "cnm_259",
+  "strength": "hard",
+  "reason": "直线与圆的位置关系由点与圆的位置关系推广而来，需要先掌握点与圆的位置关系"
+ },
+ {
+  "topicId": "cnm_261",
+  "prerequisiteId": "cnm_260",
+  "strength": "hard",
+  "reason": "切线的判定要依据直线与圆的位置关系，需要先理解什么是相切"
+ },
+ {
+  "topicId": "cnm_262",
+  "prerequisiteId": "cnm_260",
+  "strength": "hard",
+  "reason": "切线的性质要依据直线与圆的位置关系，需要先理解什么是相切"
+ },
+ {
+  "topicId": "cnm_263",
+  "prerequisiteId": "cnm_262",
+  "strength": "hard",
+  "reason": "切线长定理的证明要用到切线垂直于过切点的半径，需要先掌握切线的性质"
+ },
+ {
+  "topicId": "cnm_264",
+  "prerequisiteId": "cnm_263",
+  "strength": "hard",
+  "reason": "三角形内切圆的圆心到三边距离相等，要用切线长定理来推导"
+ },
+ {
+  "topicId": "cnm_265",
+  "prerequisiteId": "cnm_259",
+  "strength": "hard",
+  "reason": "三角形外接圆要求三个顶点都在圆上，需要先理解点与圆的位置关系"
+ },
+ {
+  "topicId": "cnm_266",
+  "prerequisiteId": "cnm_265",
+  "strength": "hard",
+  "reason": "正多边形与圆的关系要用到外接圆，需要先掌握三角形的外接圆"
+ },
+ {
+  "topicId": "cnm_266",
+  "prerequisiteId": "cnm_256",
+  "strength": "soft",
+  "reason": "正多边形作图要把圆周等分，等分圆周与弧长的知识有关"
+ },
+ {
+  "topicId": "cnm_267",
+  "prerequisiteId": "cnm_235",
+  "strength": "hard",
+  "reason": "生活中的优化问题常转化为求二次函数的最值，需要先会求最值"
+ },
+ {
+  "topicId": "cnm_269",
+  "prerequisiteId": "cnm_268",
+  "strength": "hard",
+  "reason": "平行线分线段成比例讨论线段的比，需要先理解成比例线段"
+ },
+ {
+  "topicId": "cnm_270",
+  "prerequisiteId": "cnm_268",
+  "strength": "hard",
+  "reason": "相似多边形要求对应边成比例，需要先理解成比例线段"
+ },
+ {
+  "topicId": "cnm_271",
+  "prerequisiteId": "cnm_270",
+  "strength": "hard",
+  "reason": "相似三角形是相似多边形的特例，需要先理解相似多边形的定义"
+ },
+ {
+  "topicId": "cnm_271",
+  "prerequisiteId": "cnm_269",
+  "strength": "hard",
+  "reason": "判定用到平行线分线段成比例"
+ },
+ {
+  "topicId": "cnm_272",
+  "prerequisiteId": "cnm_271",
+  "strength": "hard",
+  "reason": "需要相似的概念与判定"
+ },
+ {
+  "topicId": "cnm_273",
+  "prerequisiteId": "cnm_271",
+  "strength": "hard",
+  "reason": "相似三角形基本模型的应用要用到判定，需要先掌握相似三角形的判定"
+ },
+ {
+  "topicId": "cnm_273",
+  "prerequisiteId": "cnm_272",
+  "strength": "soft",
+  "reason": "相似三角形基本模型的应用要用到对应边成比例等性质，学过性质有帮助"
+ },
+ {
+  "topicId": "cnm_274",
+  "prerequisiteId": "cnm_272",
+  "strength": "hard",
+  "reason": "相似三角形的实际应用要用对应边成比例列出等式，需要先掌握相似三角形的性质"
+ },
+ {
+  "topicId": "cnm_275",
+  "prerequisiteId": "cnm_270",
+  "strength": "hard",
+  "reason": "位似是一种特殊的相似，需要先理解相似多边形的概念"
+ },
+ {
+  "topicId": "cnm_276",
+  "prerequisiteId": "cnm_272",
+  "strength": "hard",
+  "reason": "比值与大小无关依据相似"
+ },
+ {
+  "topicId": "cnm_277",
+  "prerequisiteId": "cnm_276",
+  "strength": "hard",
+  "reason": "计算特殊角的三角函数值，需要先理解锐角三角函数的定义"
+ },
+ {
+  "topicId": "cnm_278",
+  "prerequisiteId": "cnm_277",
+  "strength": "hard",
+  "reason": "解直角三角形要用三角函数值求边和角，需要先掌握特殊角的三角函数值与计算"
+ },
+ {
+  "topicId": "cnm_279",
+  "prerequisiteId": "cnm_278",
+  "strength": "hard",
+  "reason": "转化为解直角三角形"
+ },
+ {
+  "topicId": "cnm_280",
+  "prerequisiteId": "cnm_278",
+  "strength": "hard",
+  "reason": "转化为解直角三角形"
+ },
+ {
+  "topicId": "cnm_281",
+  "prerequisiteId": "cnm_272",
+  "strength": "soft",
+  "reason": "影长与物高的计算要用相似三角形对应边成比例，学过相似三角形的性质有帮助"
+ },
+ {
+  "topicId": "cnm_282",
+  "prerequisiteId": "cnm_281",
+  "strength": "hard",
+  "reason": "正投影是平行投影的特例"
+ },
+ {
+  "topicId": "cnm_283",
+  "prerequisiteId": "cnm_282",
+  "strength": "hard",
+  "reason": "三视图是物体在三个方向上的正投影，需要先理解正投影"
+ },
+ {
+  "topicId": "cnm_285",
+  "prerequisiteId": "cnm_284",
+  "strength": "hard",
+  "reason": "概率是对随机事件发生的可能性大小的度量，需要先会区分三类事件"
+ },
+ {
+  "topicId": "cnm_286",
+  "prerequisiteId": "cnm_285",
+  "strength": "hard",
+  "reason": "用列举法求概率要用到概率的定义和等可能事件的概率公式"
+ },
+ {
+  "topicId": "cnm_287",
+  "prerequisiteId": "cnm_286",
+  "strength": "hard",
+  "reason": "列表法与树状图是把列举法系统化、避免遗漏的方法，需要先会用列举法求概率"
+ },
+ {
+  "topicId": "cnm_288",
+  "prerequisiteId": "cnm_285",
+  "strength": "hard",
+  "reason": "用频率估计概率要先理解概率是可能性大小的数值度量"
+ },
+ {
+  "topicId": "cnm_289",
+  "prerequisiteId": "cnm_287",
+  "strength": "hard",
+  "reason": "判断游戏是否公平要先用列表法或树状图算出各方获胜的概率"
+ },
+ {
+  "topicId": "cnm_289",
+  "prerequisiteId": "cnm_288",
+  "strength": "soft",
+  "reason": "当结果不等可能时可以用试验频率来检验游戏的公平性"
+ },
+ {
+  "topicId": "cnm_290",
+  "prerequisiteId": "cnm_278",
+  "strength": "hard",
+  "reason": "停车位的摆放角度与占用的宽度、深度需要用解直角三角形来计算"
+ },
+ {
+  "topicId": "cnm_290",
+  "prerequisiteId": "cnm_279",
+  "strength": "soft",
+  "reason": "车位尺寸的测算与仰角、俯角、方向角问题同属解直角三角形的实际建模"
+ },
+ {
+  "topicId": "cnm_291",
+  "prerequisiteId": "cnm_283",
+  "strength": "hard",
+  "reason": "建筑的三视图是分析其外形的主要工具，需要先会三视图及由三视图想象立体图形"
+ },
+ {
+  "topicId": "cnm_291",
+  "prerequisiteId": "cnm_274",
+  "strength": "soft",
+  "reason": "建筑模型与实物之间的比例换算沿用相似三角形实际应用中的思想"
+ },
+ {
+  "topicId": "cnm_307",
+  "prerequisiteId": "cnm_284",
+  "strength": "hard",
+  "reason": "比较可能性大小要先会区分必然事件、不可能事件与随机事件"
+ },
+ {
+  "topicId": "cnm_308",
+  "prerequisiteId": "cnm_285",
+  "strength": "hard",
+  "reason": "概率的取值范围是在理解概率意义的基础上得到的"
+ },
+ {
+  "topicId": "cnm_309",
+  "prerequisiteId": "cnm_285",
+  "strength": "hard",
+  "reason": "判断能否用公式计算概率，要先理解等可能事件概率的含义"
+ },
+ {
+  "topicId": "cnm_310",
+  "prerequisiteId": "cnm_287",
+  "strength": "hard",
+  "reason": "放回与不放回情形的所有结果都要用列表法或树状图列出"
+ },
+ {
+  "topicId": "cnm_311",
+  "prerequisiteId": "cnm_287",
+  "strength": "hard",
+  "reason": "三步试验的树状图是两步试验列表法与树状图的推广"
+ },
+ {
+  "topicId": "cnm_312",
+  "prerequisiteId": "cnm_288",
+  "strength": "hard",
+  "reason": "估计实际概率的方法就是用频率估计概率"
+ },
+ {
+  "topicId": "cnm_313",
+  "prerequisiteId": "cnm_285",
+  "strength": "hard",
+  "reason": "按等可能计算概率要用到概率的定义和公式"
+ },
+ {
+  "topicId": "cnm_314",
+  "prerequisiteId": "cnm_288",
+  "strength": "hard",
+  "reason": "要用大量重复试验中频率的稳定性解释概率，才能辨析对概率的各种误解"
+ },
+ {
+  "topicId": "cnm_315",
+  "prerequisiteId": "cnm_312",
+  "strength": "hard",
+  "reason": "检验游戏公平性时要用试验频率去估计概率，需要先会用频率估计实际概率"
+ },
+ {
+  "topicId": "cnm_315",
+  "prerequisiteId": "cnm_289",
+  "strength": "hard",
+  "reason": "设计公平游戏要先掌握概率的应用与游戏公平性的判断方法"
+ },
+ {
+  "topicId": "cnm_315",
+  "prerequisiteId": "cnm_314",
+  "strength": "soft",
+  "reason": "解释试验频率与理论概率的差别时要避免对概率意义的常见误解"
+ },
+ {
+  "topicId": "cnm_h002",
+  "prerequisiteId": "cnm_h001",
+  "strength": "hard",
+  "reason": "判断一个对象属不属于集合，要先知道集合是由确定元素组成的。"
+ },
+ {
+  "topicId": "cnm_h003",
+  "prerequisiteId": "cnm_h002",
+  "strength": "hard",
+  "reason": "列举法要确认写出来的每一个对象都属于这个集合。"
+ },
+ {
+  "topicId": "cnm_h004",
+  "prerequisiteId": "cnm_h003",
+  "strength": "hard",
+  "reason": "描述法和列举法是同一批集合的两种写法，先会列举再读描述更稳。"
+ },
+ {
+  "topicId": "cnm_h005",
+  "prerequisiteId": "cnm_h004",
+  "strength": "hard",
+  "reason": "常用数集常用描述法表示，需要先读得懂描述法。"
+ },
+ {
+  "topicId": "cnm_h006",
+  "prerequisiteId": "cnm_h005",
+  "strength": "hard",
+  "reason": "判断数集之间谁包含谁，要先认识这些常用数集。"
+ },
+ {
+  "topicId": "cnm_h007",
+  "prerequisiteId": "cnm_h006",
+  "strength": "hard",
+  "reason": "真子集是去掉自身之后的子集，必须先会判断子集。"
+ },
+ {
+  "topicId": "cnm_h008",
+  "prerequisiteId": "cnm_h006",
+  "strength": "hard",
+  "reason": "交集是两个集合的公共部分，判断时要用到元素是否属于集合以及子集语言。"
+ },
+ {
+  "topicId": "cnm_h009",
+  "prerequisiteId": "cnm_h008",
+  "strength": "hard",
+  "reason": "并集个数要用到交集，避免把公共元素算两次。"
+ },
+ {
+  "topicId": "cnm_h010",
+  "prerequisiteId": "cnm_h009",
+  "strength": "hard",
+  "reason": "补集和并集一起才能说清全集被分成的两部分。"
+ },
+ {
+  "topicId": "cnm_h011",
+  "prerequisiteId": "cnm_h010",
+  "strength": "hard",
+  "reason": "交、并、补的混合运算要先分别会做这三种运算。"
+ },
+ {
+  "topicId": "cnm_h012",
+  "prerequisiteId": "cnm_h006",
+  "strength": "hard",
+  "reason": "充分条件可以用集合包含来理解：能推出，就是一个集合落在另一个里面。"
+ },
+ {
+  "topicId": "cnm_h013",
+  "prerequisiteId": "cnm_h012",
+  "strength": "hard",
+  "reason": "充要条件就是充分条件和必要条件同时成立。"
+ },
+ {
+  "topicId": "cnm_h014",
+  "prerequisiteId": "cnm_h012",
+  "strength": "hard",
+  "reason": "含有量词的命题仍要判断能不能推出，需要先会看条件关系。"
+ },
+ {
+  "topicId": "cnm_h015",
+  "prerequisiteId": "cnm_h014",
+  "strength": "hard",
+  "reason": "否定全称或存在命题，要先分清句子用的是哪一种量词。"
+ },
+ {
+  "topicId": "cnm_h016",
+  "prerequisiteId": "cnm_h005",
+  "strength": "hard",
+  "reason": "不等式比较的是实数，对象都在实数集里。"
+ },
+ {
+  "topicId": "cnm_h017",
+  "prerequisiteId": "cnm_h016",
+  "strength": "hard",
+  "reason": "解集是使不等式成立的未知数的取值，要先认识不等式本身。"
+ },
+ {
+  "topicId": "cnm_h018",
+  "prerequisiteId": "cnm_h017",
+  "strength": "hard",
+  "reason": "用性质变形之后，还要把结果写成解集。"
+ },
+ {
+  "topicId": "cnm_h019",
+  "prerequisiteId": "cnm_h018",
+  "strength": "hard",
+  "reason": "作差之后要依据差的符号判断大小，这就是不等式的性质。"
+ },
+ {
+  "topicId": "cnm_h020",
+  "prerequisiteId": "cnm_h017",
+  "strength": "hard",
+  "reason": "整数解是解集里的整数，要先求出不等式的解集。"
+ },
+ {
+  "topicId": "cnm_h021",
+  "prerequisiteId": "cnm_h018",
+  "strength": "hard",
+  "reason": "基本不等式的证明要用不等式的基本性质。"
+ },
+ {
+  "topicId": "cnm_h022",
+  "prerequisiteId": "cnm_h021",
+  "strength": "hard",
+  "reason": "用基本不等式求最值，要先会基本不等式和等号条件。"
+ },
+ {
+  "topicId": "cnm_h023",
+  "prerequisiteId": "cnm_h018",
+  "strength": "hard",
+  "reason": "从函数观点看方程和不等式，仍然要会比较函数值的大小。"
+ },
+ {
+  "topicId": "cnm_h023",
+  "prerequisiteId": "cnm_234",
+  "strength": "hard",
+  "reason": "方程的根与二次函数的关系，初中已经讨论过，高中在此基础上看不等式。"
+ },
+ {
+  "topicId": "cnm_h024",
+  "prerequisiteId": "cnm_h023",
+  "strength": "hard",
+  "reason": "解一元二次不等式要借助二次函数图象或对应方程的根。"
+ },
+ {
+  "topicId": "cnm_h024",
+  "prerequisiteId": "cnm_224",
+  "strength": "soft",
+  "reason": "十字相乘或提公因式能把二次式拆开，从而确定根。"
+ },
+ {
+  "topicId": "cnm_h025",
+  "prerequisiteId": "cnm_h024",
+  "strength": "hard",
+  "reason": "含参讨论要先会解不含参的一元二次不等式。"
+ },
+ {
+  "topicId": "cnm_h026",
+  "prerequisiteId": "cnm_h024",
+  "strength": "hard",
+  "reason": "实际限制常常列成一元二次不等式，再求符合实际的解。"
+ },
+ {
+  "topicId": "cnm_h027",
+  "prerequisiteId": "cnm_h001",
+  "strength": "hard",
+  "reason": "高中用集合与对应定义函数，要先知道集合的含义。"
+ },
+ {
+  "topicId": "cnm_h027",
+  "prerequisiteId": "cnm_229",
+  "strength": "hard",
+  "reason": "二次函数也是初中已经学过的函数，高中定义要能覆盖它。"
+ },
+ {
+  "topicId": "cnm_h028",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "定义域是函数概念的一部分，先要知道函数是什么。"
+ },
+ {
+  "topicId": "cnm_h029",
+  "prerequisiteId": "cnm_h028",
+  "strength": "hard",
+  "reason": "值域是定义域上所有函数值组成的集合，要先确定定义域。"
+ },
+ {
+  "topicId": "cnm_h030",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "解析式、图象和列表表示的都是同一个函数概念。"
+ },
+ {
+  "topicId": "cnm_h031",
+  "prerequisiteId": "cnm_h030",
+  "strength": "hard",
+  "reason": "分段函数是用不止一个解析式表示同一个函数。"
+ },
+ {
+  "topicId": "cnm_h032",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "单调性是函数的性质，要先有函数和函数值的比较。"
+ },
+ {
+  "topicId": "cnm_h033",
+  "prerequisiteId": "cnm_h032",
+  "strength": "hard",
+  "reason": "用定义证明之前，要先知道递增和递减的含义。"
+ },
+ {
+  "topicId": "cnm_h033",
+  "prerequisiteId": "cnm_h019",
+  "strength": "hard",
+  "reason": "证明单调性通常比较 f(x2)−f(x1) 的符号，这是作差法。"
+ },
+ {
+  "topicId": "cnm_h034",
+  "prerequisiteId": "cnm_h032",
+  "strength": "hard",
+  "reason": "闭区间上的最值要结合单调性或顶点来判断。"
+ },
+ {
+  "topicId": "cnm_h034",
+  "prerequisiteId": "cnm_235",
+  "strength": "soft",
+  "reason": "二次函数的最值在初中学过，高中把它放进一般函数的最值里。"
+ },
+ {
+  "topicId": "cnm_h035",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "奇偶性要求定义域关于原点对称，并比较 f(−x) 与 f(x)。"
+ },
+ {
+  "topicId": "cnm_h036",
+  "prerequisiteId": "cnm_h035",
+  "strength": "hard",
+  "reason": "图象对称是奇偶性的几何说法，要先会判断奇偶。"
+ },
+ {
+  "topicId": "cnm_h037",
+  "prerequisiteId": "cnm_h032",
+  "strength": "hard",
+  "reason": "比较几个幂函数，要会看它们在区间上的增减。"
+ },
+ {
+  "topicId": "cnm_h037",
+  "prerequisiteId": "cnm_230",
+  "strength": "hard",
+  "reason": "y=x² 是幂函数里最基本的一个，它的图象在初中已经学过。"
+ },
+ {
+  "topicId": "cnm_h037",
+  "prerequisiteId": "cnm_237",
+  "strength": "soft",
+  "reason": "y=1/x 就是反比例函数，讨论幂函数时会回到它。"
+ },
+ {
+  "topicId": "cnm_h038",
+  "prerequisiteId": "cnm_h031",
+  "strength": "hard",
+  "reason": "简单应用里既有一个解析式，也有分段计费这种分段函数。"
+ },
+ {
+  "topicId": "cnm_h039",
+  "prerequisiteId": "cnm_h037",
+  "strength": "hard",
+  "reason": "分数指数幂把根式和幂统一起来，幂函数是它的直接前奏。"
+ },
+ {
+  "topicId": "cnm_h040",
+  "prerequisiteId": "cnm_h039",
+  "strength": "hard",
+  "reason": "指数幂的运算性质要先对整数指数和分数指数的含义成立。"
+ },
+ {
+  "topicId": "cnm_h041",
+  "prerequisiteId": "cnm_h040",
+  "strength": "hard",
+  "reason": "指数函数的函数值就是具体的指数幂，要先会算指数幂。"
+ },
+ {
+  "topicId": "cnm_h042",
+  "prerequisiteId": "cnm_h041",
+  "strength": "hard",
+  "reason": "单调性是指数函数的性质，要先认识指数函数。"
+ },
+ {
+  "topicId": "cnm_h043",
+  "prerequisiteId": "cnm_h041",
+  "strength": "hard",
+  "reason": "对数是指数的逆运算，要先知道 a 的多少次方等于 N。"
+ },
+ {
+  "topicId": "cnm_h044",
+  "prerequisiteId": "cnm_h043",
+  "strength": "hard",
+  "reason": "对数运算性质建立在对数的定义上。"
+ },
+ {
+  "topicId": "cnm_h045",
+  "prerequisiteId": "cnm_h044",
+  "strength": "hard",
+  "reason": "换底公式的推导要用对数的运算性质。"
+ },
+ {
+  "topicId": "cnm_h046",
+  "prerequisiteId": "cnm_h044",
+  "strength": "hard",
+  "reason": "对数函数的求值要用对数的定义和运算。"
+ },
+ {
+  "topicId": "cnm_h047",
+  "prerequisiteId": "cnm_h046",
+  "strength": "hard",
+  "reason": "对数函数的单调性要先有对数函数本身。"
+ },
+ {
+  "topicId": "cnm_h048",
+  "prerequisiteId": "cnm_h046",
+  "strength": "hard",
+  "reason": "互为反函数是对数函数和指数函数的对应关系。"
+ },
+ {
+  "topicId": "cnm_h049",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "零点是函数值为 0 的自变量，要先有函数概念。"
+ },
+ {
+  "topicId": "cnm_h049",
+  "prerequisiteId": "cnm_234",
+  "strength": "hard",
+  "reason": "二次函数的零点就是对应一元二次方程的根。"
+ },
+ {
+  "topicId": "cnm_h050",
+  "prerequisiteId": "cnm_h049",
+  "strength": "hard",
+  "reason": "二分法用来缩小零点所在的区间，要先知道零点是什么。"
+ },
+ {
+  "topicId": "cnm_h051",
+  "prerequisiteId": "cnm_h046",
+  "strength": "hard",
+  "reason": "有些反问题要用对数把指数模型解出来。"
+ },
+ {
+  "topicId": "cnm_h052",
+  "prerequisiteId": "cnm_h051",
+  "strength": "hard",
+  "reason": "预测是在已经选定的函数模型上代入计算。"
+ },
+ {
+  "topicId": "cnm_h053",
+  "prerequisiteId": "cnm_h051",
+  "strength": "hard",
+  "reason": "本册的建模活动用函数描述变化，要先会选择函数模型。"
+ },
+ {
+  "topicId": "cnm_h054",
+  "prerequisiteId": "cnm_h053",
+  "strength": "hard",
+  "reason": "把具体数据套进函数之前，要先按建模步骤提出问题和检验。"
+ },
+ {
+  "topicId": "cnm_h055",
+  "prerequisiteId": "cnm_244",
+  "strength": "soft",
+  "reason": "正角和负角按旋转方向区分，旋转的概念在图形的旋转里学过。"
+ },
+ {
+  "topicId": "cnm_h056",
+  "prerequisiteId": "cnm_h055",
+  "strength": "hard",
+  "reason": "终边相同的角是在任意角的基础上相差若干周。"
+ },
+ {
+  "topicId": "cnm_h057",
+  "prerequisiteId": "cnm_h056",
+  "strength": "hard",
+  "reason": "弧度用来度量任意角，要先有角的终边。"
+ },
+ {
+  "topicId": "cnm_h058",
+  "prerequisiteId": "cnm_h057",
+  "strength": "hard",
+  "reason": "角度和弧度的换算建立在弧度定义上。"
+ },
+ {
+  "topicId": "cnm_h059",
+  "prerequisiteId": "cnm_h057",
+  "strength": "hard",
+  "reason": "弧度制下的弧长公式直接用圆心角的弧度数。"
+ },
+ {
+  "topicId": "cnm_h059",
+  "prerequisiteId": "cnm_256",
+  "strength": "soft",
+  "reason": "初中用角度计算弧长，高中改用弧度，两者说的是同一段弧。"
+ },
+ {
+  "topicId": "cnm_h060",
+  "prerequisiteId": "cnm_h058",
+  "strength": "hard",
+  "reason": "三角函数既用角度也用弧度，要先会换算。"
+ },
+ {
+  "topicId": "cnm_h060",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "正弦、余弦是从角的集合到实数的函数。"
+ },
+ {
+  "topicId": "cnm_h060",
+  "prerequisiteId": "cnm_276",
+  "strength": "hard",
+  "reason": "锐角三角函数是单位圆定义在锐角时的特殊情形。"
+ },
+ {
+  "topicId": "cnm_h060",
+  "prerequisiteId": "cnm_250",
+  "strength": "soft",
+  "reason": "单位圆定义用到圆上的点，需要圆的基本概念。"
+ },
+ {
+  "topicId": "cnm_h061",
+  "prerequisiteId": "cnm_h060",
+  "strength": "hard",
+  "reason": "各象限的符号来自单位圆上点的横、纵坐标。"
+ },
+ {
+  "topicId": "cnm_h062",
+  "prerequisiteId": "cnm_h060",
+  "strength": "hard",
+  "reason": "同角关系来自单位圆上点满足 x²+y²=1。"
+ },
+ {
+  "topicId": "cnm_h063",
+  "prerequisiteId": "cnm_h062",
+  "strength": "hard",
+  "reason": "由一个三角函数求另一个，要用同角的平方关系并判断符号。"
+ },
+ {
+  "topicId": "cnm_h063",
+  "prerequisiteId": "cnm_277",
+  "strength": "soft",
+  "reason": "30°、45°、60° 的三角函数值在初中已经计算过。"
+ },
+ {
+  "topicId": "cnm_h064",
+  "prerequisiteId": "cnm_h061",
+  "strength": "hard",
+  "reason": "诱导公式要把角变到锐角，并处理符号。"
+ },
+ {
+  "topicId": "cnm_h065",
+  "prerequisiteId": "cnm_h064",
+  "strength": "hard",
+  "reason": "求值就是把诱导公式用到具体的角上。"
+ },
+ {
+  "topicId": "cnm_h066",
+  "prerequisiteId": "cnm_h065",
+  "strength": "hard",
+  "reason": "画正弦图象、讨论性质时，要会求特殊角的正弦。"
+ },
+ {
+  "topicId": "cnm_h067",
+  "prerequisiteId": "cnm_h066",
+  "strength": "hard",
+  "reason": "单调区间是正弦函数图象性质的一部分。"
+ },
+ {
+  "topicId": "cnm_h068",
+  "prerequisiteId": "cnm_h066",
+  "strength": "hard",
+  "reason": "余弦函数和正弦函数用同一套周期、最值语言。"
+ },
+ {
+  "topicId": "cnm_h069",
+  "prerequisiteId": "cnm_h066",
+  "strength": "hard",
+  "reason": "正切等于正弦除以余弦，要先有正弦和余弦。"
+ },
+ {
+  "topicId": "cnm_h070",
+  "prerequisiteId": "cnm_h062",
+  "strength": "hard",
+  "reason": "和差公式的推导和检验会用到同角关系。"
+ },
+ {
+  "topicId": "cnm_h071",
+  "prerequisiteId": "cnm_h070",
+  "strength": "hard",
+  "reason": "和角公式与差角公式是同一组恒等式的两种写法。"
+ },
+ {
+  "topicId": "cnm_h072",
+  "prerequisiteId": "cnm_h071",
+  "strength": "hard",
+  "reason": "正切的和差由正弦、余弦的和差相除得到。"
+ },
+ {
+  "topicId": "cnm_h073",
+  "prerequisiteId": "cnm_h071",
+  "strength": "hard",
+  "reason": "二倍角是两角和公式里两个角相等的特例。"
+ },
+ {
+  "topicId": "cnm_h074",
+  "prerequisiteId": "cnm_h073",
+  "strength": "hard",
+  "reason": "简单恒等变换要把同角关系和二倍角放在一起用。"
+ },
+ {
+  "topicId": "cnm_h075",
+  "prerequisiteId": "cnm_h066",
+  "strength": "hard",
+  "reason": "正弦型函数是在正弦函数上改变振幅、周期和左右位置。"
+ },
+ {
+  "topicId": "cnm_h076",
+  "prerequisiteId": "cnm_h075",
+  "strength": "hard",
+  "reason": "读振幅和周期，要先认识 y=Asin(ωx+φ) 的各个字母。"
+ },
+ {
+  "topicId": "cnm_h077",
+  "prerequisiteId": "cnm_h076",
+  "strength": "hard",
+  "reason": "由最大、最小和周期反求参数，要先会从解析式读参数。"
+ },
+ {
+  "topicId": "cnm_h078",
+  "prerequisiteId": "cnm_h077",
+  "strength": "hard",
+  "reason": "用正弦型函数描述周期现象，要会确定振幅和平衡位置。"
+ },
+ {
+  "topicId": "cnm_h078",
+  "prerequisiteId": "cnm_278",
+  "strength": "soft",
+  "reason": "测量问题里仍会用到解直角三角形。"
+ },
+ {
+  "topicId": "cnm_h080",
+  "prerequisiteId": "cnm_h079",
+  "strength": "hard",
+  "reason": "判断相等或共线，要先知道向量有大小和方向。"
+ },
+ {
+  "topicId": "cnm_h081",
+  "prerequisiteId": "cnm_h080",
+  "strength": "hard",
+  "reason": "向量加法用三角形法则，要把相等向量移到一起。"
+ },
+ {
+  "topicId": "cnm_h082",
+  "prerequisiteId": "cnm_h081",
+  "strength": "hard",
+  "reason": "减法定义成加上相反向量，要先会加法。"
+ },
+ {
+  "topicId": "cnm_h083",
+  "prerequisiteId": "cnm_h081",
+  "strength": "hard",
+  "reason": "数乘和加法一起才有线性运算。"
+ },
+ {
+  "topicId": "cnm_h084",
+  "prerequisiteId": "cnm_h083",
+  "strength": "hard",
+  "reason": "共线就是一个向量是另一个的实数倍，这是数乘。"
+ },
+ {
+  "topicId": "cnm_h085",
+  "prerequisiteId": "cnm_h084",
+  "strength": "hard",
+  "reason": "基底必须不共线，要先会判断共线。"
+ },
+ {
+  "topicId": "cnm_h086",
+  "prerequisiteId": "cnm_h085",
+  "strength": "hard",
+  "reason": "坐标是在一组基底下的系数，基本定理保证这种写法唯一。"
+ },
+ {
+  "topicId": "cnm_h087",
+  "prerequisiteId": "cnm_h086",
+  "strength": "hard",
+  "reason": "坐标运算就是对向量的横、纵坐标分别计算。"
+ },
+ {
+  "topicId": "cnm_h088",
+  "prerequisiteId": "cnm_h087",
+  "strength": "hard",
+  "reason": "数量积的坐标公式要用坐标的乘法。"
+ },
+ {
+  "topicId": "cnm_h089",
+  "prerequisiteId": "cnm_h088",
+  "strength": "hard",
+  "reason": "运算律是在数量积定义之后用来拆开计算的，要先会求数量积。"
+ },
+ {
+  "topicId": "cnm_h090",
+  "prerequisiteId": "cnm_h088",
+  "strength": "hard",
+  "reason": "夹角的余弦由数量积和两个模决定。"
+ },
+ {
+  "topicId": "cnm_h091",
+  "prerequisiteId": "cnm_h090",
+  "strength": "hard",
+  "reason": "余弦定理里的夹角和边长，都可以用向量的模与数量积来看。"
+ },
+ {
+  "topicId": "cnm_h091",
+  "prerequisiteId": "cnm_h060",
+  "strength": "hard",
+  "reason": "余弦定理要用任意角的余弦，不能只停留在锐角。"
+ },
+ {
+  "topicId": "cnm_h092",
+  "prerequisiteId": "cnm_h091",
+  "strength": "hard",
+  "reason": "解三角形时正弦定理和余弦定理要配合使用。"
+ },
+ {
+  "topicId": "cnm_h093",
+  "prerequisiteId": "cnm_h092",
+  "strength": "hard",
+  "reason": "解三角形要会选择正弦定理或余弦定理。"
+ },
+ {
+  "topicId": "cnm_h094",
+  "prerequisiteId": "cnm_h093",
+  "strength": "hard",
+  "reason": "测量问题先化成三角形，再解这个三角形。"
+ },
+ {
+  "topicId": "cnm_h095",
+  "prerequisiteId": "cnm_h090",
+  "strength": "hard",
+  "reason": "用向量研究垂直和长度，依靠数量积与模。"
+ },
+ {
+  "topicId": "cnm_h096",
+  "prerequisiteId": "cnm_h095",
+  "strength": "hard",
+  "reason": "探究活动用向量的模和数量积研究三角形。"
+ },
+ {
+  "topicId": "cnm_h096",
+  "prerequisiteId": "cnm_h092",
+  "strength": "hard",
+  "reason": "用向量得到的边角关系要和正余弦定理对照。"
+ },
+ {
+  "topicId": "cnm_h097",
+  "prerequisiteId": "cnm_h005",
+  "strength": "hard",
+  "reason": "复数是实数集的扩充，要先认识实数集。"
+ },
+ {
+  "topicId": "cnm_h098",
+  "prerequisiteId": "cnm_h097",
+  "strength": "hard",
+  "reason": "复平面上的点由实部和虚部两个坐标决定。"
+ },
+ {
+  "topicId": "cnm_h099",
+  "prerequisiteId": "cnm_h097",
+  "strength": "hard",
+  "reason": "比较两个复数，就是比较它们的实部和虚部。"
+ },
+ {
+  "topicId": "cnm_h100",
+  "prerequisiteId": "cnm_h099",
+  "strength": "hard",
+  "reason": "加完之后仍写成 a+bi，要能认出实部和虚部。"
+ },
+ {
+  "topicId": "cnm_h101",
+  "prerequisiteId": "cnm_h100",
+  "strength": "hard",
+  "reason": "加减的几何意义是把复数看成向量再相加减。"
+ },
+ {
+  "topicId": "cnm_h101",
+  "prerequisiteId": "cnm_h081",
+  "strength": "soft",
+  "reason": "复数加法对应向量加法，三角形法则在这里仍然适用。"
+ },
+ {
+  "topicId": "cnm_h102",
+  "prerequisiteId": "cnm_h100",
+  "strength": "hard",
+  "reason": "乘法按分配律展开，再用 i²=−1 合并实部和虚部。"
+ },
+ {
+  "topicId": "cnm_h103",
+  "prerequisiteId": "cnm_h102",
+  "strength": "hard",
+  "reason": "除法要乘共轭，本质是一次乘法。"
+ },
+ {
+  "topicId": "cnm_h104",
+  "prerequisiteId": "cnm_h102",
+  "strength": "hard",
+  "reason": "幂是同一个复数连乘，要先会乘法。"
+ },
+ {
+  "topicId": "cnm_h105",
+  "prerequisiteId": "cnm_283",
+  "strength": "soft",
+  "reason": "从三视图想象棱柱，是认识立体图形的一种办法。"
+ },
+ {
+  "topicId": "cnm_h106",
+  "prerequisiteId": "cnm_h105",
+  "strength": "hard",
+  "reason": "圆柱、圆锥、球和棱柱一起构成基本几何体。"
+ },
+ {
+  "topicId": "cnm_h106",
+  "prerequisiteId": "cnm_258",
+  "strength": "soft",
+  "reason": "圆锥的侧面在初中已经展开过。"
+ },
+ {
+  "topicId": "cnm_h107",
+  "prerequisiteId": "cnm_h106",
+  "strength": "hard",
+  "reason": "组合体由柱、锥、球这些基本几何体拼成。"
+ },
+ {
+  "topicId": "cnm_h108",
+  "prerequisiteId": "cnm_h105",
+  "strength": "hard",
+  "reason": "斜二测用来画棱柱等水平放置的图形。"
+ },
+ {
+  "topicId": "cnm_h109",
+  "prerequisiteId": "cnm_h108",
+  "strength": "hard",
+  "reason": "画直观图就是按斜二测的长度规则作图。"
+ },
+ {
+  "topicId": "cnm_h110",
+  "prerequisiteId": "cnm_h109",
+  "strength": "hard",
+  "reason": "计算表面积前要分清底面和侧面，直观图帮助识别这些面。"
+ },
+ {
+  "topicId": "cnm_h110",
+  "prerequisiteId": "cnm_258",
+  "strength": "hard",
+  "reason": "圆锥侧面展开成扇形，侧面积公式在初中学过。"
+ },
+ {
+  "topicId": "cnm_h111",
+  "prerequisiteId": "cnm_h110",
+  "strength": "hard",
+  "reason": "体积和表面积都是简单几何体的度量，先分清底面积和高。"
+ },
+ {
+  "topicId": "cnm_h112",
+  "prerequisiteId": "cnm_h111",
+  "strength": "hard",
+  "reason": "球的体积和柱、锥的体积放在同一节比较倍数。"
+ },
+ {
+  "topicId": "cnm_h113",
+  "prerequisiteId": "cnm_h105",
+  "strength": "hard",
+  "reason": "平面的基本事实要用长方体这类模型来看点、线、面。"
+ },
+ {
+  "topicId": "cnm_h114",
+  "prerequisiteId": "cnm_h113",
+  "strength": "hard",
+  "reason": "判断相交、平行还是异面，要先知道什么叫共面。"
+ },
+ {
+  "topicId": "cnm_h115",
+  "prerequisiteId": "cnm_h114",
+  "strength": "hard",
+  "reason": "线面、面面的位置是在空间直线位置上继续分类。"
+ },
+ {
+  "topicId": "cnm_h116",
+  "prerequisiteId": "cnm_h115",
+  "strength": "hard",
+  "reason": "判定线面平行之前，要先分清平行和相交。"
+ },
+ {
+  "topicId": "cnm_h117",
+  "prerequisiteId": "cnm_h116",
+  "strength": "hard",
+  "reason": "性质定理用在已经知道线面平行之后。"
+ },
+ {
+  "topicId": "cnm_h118",
+  "prerequisiteId": "cnm_h116",
+  "strength": "hard",
+  "reason": "面面平行的判定要先会判定线面平行。"
+ },
+ {
+  "topicId": "cnm_h119",
+  "prerequisiteId": "cnm_h118",
+  "strength": "hard",
+  "reason": "有了面面平行，才能用性质得到交线平行。"
+ },
+ {
+  "topicId": "cnm_h120",
+  "prerequisiteId": "cnm_h115",
+  "strength": "hard",
+  "reason": "线面垂直是线面位置关系里的特殊相交。"
+ },
+ {
+  "topicId": "cnm_h121",
+  "prerequisiteId": "cnm_h120",
+  "strength": "hard",
+  "reason": "性质定理的前提是已经有线面垂直。"
+ },
+ {
+  "topicId": "cnm_h122",
+  "prerequisiteId": "cnm_h120",
+  "strength": "hard",
+  "reason": "面面垂直可以用其中一个平面经过另一平面的垂线来判定。"
+ },
+ {
+  "topicId": "cnm_h124",
+  "prerequisiteId": "cnm_h123",
+  "strength": "hard",
+  "reason": "简单随机抽样是获取样本数据的一种具体办法。"
+ },
+ {
+  "topicId": "cnm_h125",
+  "prerequisiteId": "cnm_h124",
+  "strength": "hard",
+  "reason": "分层之后，每一层内部仍做简单随机抽样。"
+ },
+ {
+  "topicId": "cnm_h126",
+  "prerequisiteId": "cnm_h125",
+  "strength": "hard",
+  "reason": "要会两种抽样，才能根据总体特点选择。"
+ },
+ {
+  "topicId": "cnm_h127",
+  "prerequisiteId": "cnm_h126",
+  "strength": "hard",
+  "reason": "直方图用的是抽出来的样本，要先有样本。"
+ },
+ {
+  "topicId": "cnm_h128",
+  "prerequisiteId": "cnm_h127",
+  "strength": "hard",
+  "reason": "读图就是从频率和组距还原频数。"
+ },
+ {
+  "topicId": "cnm_h129",
+  "prerequisiteId": "cnm_h128",
+  "strength": "hard",
+  "reason": "百分位数要在排好序的样本上找位置，读分布是前提。"
+ },
+ {
+  "topicId": "cnm_h130",
+  "prerequisiteId": "cnm_h128",
+  "strength": "hard",
+  "reason": "用样本估计中心，数据来自已经整理的样本。"
+ },
+ {
+  "topicId": "cnm_h131",
+  "prerequisiteId": "cnm_h130",
+  "strength": "hard",
+  "reason": "方差是围绕平均数计算的，要先有平均数。"
+ },
+ {
+  "topicId": "cnm_h132",
+  "prerequisiteId": "cnm_h130",
+  "strength": "hard",
+  "reason": "选择图表是为了表达样本的中心和分布。"
+ },
+ {
+  "topicId": "cnm_h133",
+  "prerequisiteId": "cnm_h131",
+  "strength": "hard",
+  "reason": "案例里既看平均水平，也看波动。"
+ },
+ {
+  "topicId": "cnm_h134",
+  "prerequisiteId": "cnm_284",
+  "strength": "hard",
+  "reason": "样本点是随机试验的结果，随机事件的语言在初中学过。"
+ },
+ {
+  "topicId": "cnm_h134",
+  "prerequisiteId": "cnm_h001",
+  "strength": "hard",
+  "reason": "样本空间是所有结果组成的集合。"
+ },
+ {
+  "topicId": "cnm_h135",
+  "prerequisiteId": "cnm_h134",
+  "strength": "hard",
+  "reason": "事件是样本空间的子集。"
+ },
+ {
+  "topicId": "cnm_h136",
+  "prerequisiteId": "cnm_h135",
+  "strength": "hard",
+  "reason": "事件的交、并、补要先把事件看成集合。"
+ },
+ {
+  "topicId": "cnm_h136",
+  "prerequisiteId": "cnm_h008",
+  "strength": "hard",
+  "reason": "同时发生就是交集，至少一个发生就是并集。"
+ },
+ {
+  "topicId": "cnm_h137",
+  "prerequisiteId": "cnm_h136",
+  "strength": "hard",
+  "reason": "古典概率等于事件里的样本点数除以样本空间的点数。"
+ },
+ {
+  "topicId": "cnm_h137",
+  "prerequisiteId": "cnm_286",
+  "strength": "hard",
+  "reason": "列举样本点是初中用列举法求概率的做法。"
+ },
+ {
+  "topicId": "cnm_h137",
+  "prerequisiteId": "cnm_309",
+  "strength": "hard",
+  "reason": "使用古典概型之前要判断是不是等可能。"
+ },
+ {
+  "topicId": "cnm_h138",
+  "prerequisiteId": "cnm_h137",
+  "strength": "hard",
+  "reason": "加法公式用来求并事件的概率，古典概型是它的计算基础。"
+ },
+ {
+  "topicId": "cnm_h138",
+  "prerequisiteId": "cnm_308",
+  "strength": "soft",
+  "reason": "概率在 0 和 1 之间，对立事件的概率用 1 去减。"
+ },
+ {
+  "topicId": "cnm_h139",
+  "prerequisiteId": "cnm_h138",
+  "strength": "hard",
+  "reason": "互斥时才能把概率直接相加，对立是互斥的特殊情形。"
+ },
+ {
+  "topicId": "cnm_h140",
+  "prerequisiteId": "cnm_h139",
+  "strength": "hard",
+  "reason": "独立和互斥容易混，要先会判断互斥。"
+ },
+ {
+  "topicId": "cnm_h141",
+  "prerequisiteId": "cnm_h140",
+  "strength": "hard",
+  "reason": "多次独立试验的概率，用独立性把概率相乘。"
+ },
+ {
+  "topicId": "cnm_h142",
+  "prerequisiteId": "cnm_h137",
+  "strength": "hard",
+  "reason": "频率用来估计概率，要先知道概率本身是什么。"
+ },
+ {
+  "topicId": "cnm_h142",
+  "prerequisiteId": "cnm_288",
+  "strength": "hard",
+  "reason": "用频率估计概率是初中概率里已经做过的事。"
+ },
+ {
+  "topicId": "cnm_h143",
+  "prerequisiteId": "cnm_h142",
+  "strength": "hard",
+  "reason": "估计是否可信，要看频率是在多少次试验里得到的。"
+ },
+ {
+  "topicId": "cnm_h144",
+  "prerequisiteId": "cnm_h079",
+  "strength": "hard",
+  "reason": "空间向量是平面向量的推广，要先认识向量既有大小又有方向。"
+ },
+ {
+  "topicId": "cnm_h144",
+  "prerequisiteId": "cnm_h113",
+  "strength": "hard",
+  "reason": "用空间向量讨论立体图形之前，要先知道平面的基本事实。"
+ },
+ {
+  "topicId": "cnm_h145",
+  "prerequisiteId": "cnm_h144",
+  "strength": "hard",
+  "reason": "做空间向量的加减和数乘，要先知道空间向量是什么。"
+ },
+ {
+  "topicId": "cnm_h145",
+  "prerequisiteId": "cnm_h081",
+  "strength": "soft",
+  "reason": "空间向量的加法法则与平面向量加法相同，平面里的加法可以对照。"
+ },
+ {
+  "topicId": "cnm_h146",
+  "prerequisiteId": "cnm_h145",
+  "strength": "hard",
+  "reason": "数量积建立在向量已经能做线性运算的基础上。"
+ },
+ {
+  "topicId": "cnm_h146",
+  "prerequisiteId": "cnm_h088",
+  "strength": "hard",
+  "reason": "空间数量积是平面向量数量积的推广，坐标仍是对应分量相乘再相加。"
+ },
+ {
+  "topicId": "cnm_h147",
+  "prerequisiteId": "cnm_h146",
+  "strength": "hard",
+  "reason": "夹角余弦由数量积和两个模决定，要先会算数量积。"
+ },
+ {
+  "topicId": "cnm_h147",
+  "prerequisiteId": "cnm_h090",
+  "strength": "soft",
+  "reason": "空间向量的模和夹角，算法与平面向量的模和夹角相同。"
+ },
+ {
+  "topicId": "cnm_h148",
+  "prerequisiteId": "cnm_h145",
+  "strength": "hard",
+  "reason": "判断空间向量共线，要先会把向量写成另一个向量的数乘。"
+ },
+ {
+  "topicId": "cnm_h148",
+  "prerequisiteId": "cnm_h084",
+  "strength": "soft",
+  "reason": "空间里的共线仍对照平面向量共线定理来看。"
+ },
+ {
+  "topicId": "cnm_h149",
+  "prerequisiteId": "cnm_h148",
+  "strength": "hard",
+  "reason": "基本定理说任一向量可由三个不共面向量线性表示，要先会看共线。"
+ },
+ {
+  "topicId": "cnm_h149",
+  "prerequisiteId": "cnm_h085",
+  "strength": "hard",
+  "reason": "空间向量基本定理是平面向量基本定理增加一个方向之后的推广。"
+ },
+ {
+  "topicId": "cnm_h150",
+  "prerequisiteId": "cnm_h149",
+  "strength": "hard",
+  "reason": "正交分解是在一组两两垂直的基下表示向量，要先有基本定理。"
+ },
+ {
+  "topicId": "cnm_h150",
+  "prerequisiteId": "cnm_h146",
+  "strength": "hard",
+  "reason": "判断基向量是否垂直，要用数量积是否为 0。"
+ },
+ {
+  "topicId": "cnm_h151",
+  "prerequisiteId": "cnm_h149",
+  "strength": "hard",
+  "reason": "空间直角坐标系就是选定原点和三个两两垂直的单位向量。"
+ },
+ {
+  "topicId": "cnm_h152",
+  "prerequisiteId": "cnm_h151",
+  "strength": "hard",
+  "reason": "写出空间向量的坐标，要先建立空间直角坐标系。"
+ },
+ {
+  "topicId": "cnm_h152",
+  "prerequisiteId": "cnm_h086",
+  "strength": "soft",
+  "reason": "空间坐标的写法沿用平面向量用起点和终点表示的方法。"
+ },
+ {
+  "topicId": "cnm_h153",
+  "prerequisiteId": "cnm_h152",
+  "strength": "hard",
+  "reason": "在坐标里做加法、减法和数乘，要先会写空间向量的坐标。"
+ },
+ {
+  "topicId": "cnm_h154",
+  "prerequisiteId": "cnm_h152",
+  "strength": "hard",
+  "reason": "两点间距离是这两点所成向量的模，要先有坐标。"
+ },
+ {
+  "topicId": "cnm_h155",
+  "prerequisiteId": "cnm_h152",
+  "strength": "hard",
+  "reason": "直线的方向向量用直线上两点的坐标差来写。"
+ },
+ {
+  "topicId": "cnm_h155",
+  "prerequisiteId": "cnm_h114",
+  "strength": "soft",
+  "reason": "方向向量描述的是必修里已经讨论过的空间直线。"
+ },
+ {
+  "topicId": "cnm_h156",
+  "prerequisiteId": "cnm_h155",
+  "strength": "hard",
+  "reason": "法向量要垂直于平面内的方向向量，先要会写方向向量。"
+ },
+ {
+  "topicId": "cnm_h156",
+  "prerequisiteId": "cnm_h146",
+  "strength": "hard",
+  "reason": "法向量与平面内向量的数量积为 0，这是垂直的坐标条件。"
+ },
+ {
+  "topicId": "cnm_h157",
+  "prerequisiteId": "cnm_h155",
+  "strength": "hard",
+  "reason": "线面平行可以看成直线的方向向量与平面内两个不共线方向共面。"
+ },
+ {
+  "topicId": "cnm_h157",
+  "prerequisiteId": "cnm_h116",
+  "strength": "hard",
+  "reason": "向量判断和必修里直线与平面平行的判定说的是同一件几何事实。"
+ },
+ {
+  "topicId": "cnm_h158",
+  "prerequisiteId": "cnm_h156",
+  "strength": "hard",
+  "reason": "两个平面平行时，它们的法向量共线，要先会作法向量。"
+ },
+ {
+  "topicId": "cnm_h158",
+  "prerequisiteId": "cnm_h118",
+  "strength": "soft",
+  "reason": "面面平行的向量条件对应必修里平面与平面平行的判定。"
+ },
+ {
+  "topicId": "cnm_h159",
+  "prerequisiteId": "cnm_h156",
+  "strength": "hard",
+  "reason": "直线垂直平面时，方向向量与法向量共线。"
+ },
+ {
+  "topicId": "cnm_h159",
+  "prerequisiteId": "cnm_h120",
+  "strength": "hard",
+  "reason": "这一条是用向量重写直线与平面垂直的判定。"
+ },
+ {
+  "topicId": "cnm_h160",
+  "prerequisiteId": "cnm_h156",
+  "strength": "hard",
+  "reason": "两个平面垂直时，它们的法向量垂直，数量积为 0。"
+ },
+ {
+  "topicId": "cnm_h160",
+  "prerequisiteId": "cnm_h122",
+  "strength": "soft",
+  "reason": "面面垂直的向量条件对应必修里平面与平面垂直。"
+ },
+ {
+  "topicId": "cnm_h161",
+  "prerequisiteId": "cnm_h146",
+  "strength": "hard",
+  "reason": "空间角的余弦由方向向量的数量积和模求出。"
+ },
+ {
+  "topicId": "cnm_h161",
+  "prerequisiteId": "cnm_h155",
+  "strength": "hard",
+  "reason": "线线角、线面角都要先为直线写出方向向量。"
+ },
+ {
+  "topicId": "cnm_h162",
+  "prerequisiteId": "cnm_h156",
+  "strength": "hard",
+  "reason": "二面角可以转化为两个法向量的夹角。"
+ },
+ {
+  "topicId": "cnm_h162",
+  "prerequisiteId": "cnm_h161",
+  "strength": "hard",
+  "reason": "求出法向量之后，仍要用空间角的算法得到度数或余弦。"
+ },
+ {
+  "topicId": "cnm_h163",
+  "prerequisiteId": "cnm_h156",
+  "strength": "hard",
+  "reason": "点到平面的距离用法向量和平面上一点的坐标来算。"
+ },
+ {
+  "topicId": "cnm_h163",
+  "prerequisiteId": "cnm_h154",
+  "strength": "hard",
+  "reason": "距离公式的分子是向量投影，分母仍是向量的模。"
+ },
+ {
+  "topicId": "cnm_h164",
+  "prerequisiteId": "cnm_h163",
+  "strength": "hard",
+  "reason": "用向量做简单立体几何题时，平行、垂直和距离都要会算。"
+ },
+ {
+  "topicId": "cnm_h164",
+  "prerequisiteId": "cnm_h157",
+  "strength": "soft",
+  "reason": "综合题经常先判断线面是否平行，再计算长度或角。"
+ },
+ {
+  "topicId": "cnm_h166",
+  "prerequisiteId": "cnm_h165",
+  "strength": "hard",
+  "reason": "斜率是倾斜角的正切，要先知道倾斜角。"
+ },
+ {
+  "topicId": "cnm_h167",
+  "prerequisiteId": "cnm_h166",
+  "strength": "hard",
+  "reason": "过两点的斜率公式是用坐标差表示斜率。"
+ },
+ {
+  "topicId": "cnm_h168",
+  "prerequisiteId": "cnm_h167",
+  "strength": "hard",
+  "reason": "用斜率判断平行或垂直，要先能求出两条直线的斜率。"
+ },
+ {
+  "topicId": "cnm_h169",
+  "prerequisiteId": "cnm_h166",
+  "strength": "hard",
+  "reason": "点斜式用已知点和斜率写出直线方程。"
+ },
+ {
+  "topicId": "cnm_h170",
+  "prerequisiteId": "cnm_h169",
+  "strength": "hard",
+  "reason": "截距式是点斜式在已知两个截距时的特殊写法。"
+ },
+ {
+  "topicId": "cnm_h171",
+  "prerequisiteId": "cnm_h170",
+  "strength": "hard",
+  "reason": "把点斜式或截距式去分母、移项，就得到一般式。"
+ },
+ {
+  "topicId": "cnm_h172",
+  "prerequisiteId": "cnm_h171",
+  "strength": "hard",
+  "reason": "求两条直线的交点，就是把它们的一般式联立成方程组。"
+ },
+ {
+  "topicId": "cnm_h172",
+  "prerequisiteId": "cnm_219",
+  "strength": "soft",
+  "reason": "联立之后可能出现二次方程，需要认识一元二次方程。"
+ },
+ {
+  "topicId": "cnm_h173",
+  "prerequisiteId": "cnm_h167",
+  "strength": "hard",
+  "reason": "两点距离和过两点的斜率用的是同一对坐标差。"
+ },
+ {
+  "topicId": "cnm_h174",
+  "prerequisiteId": "cnm_h171",
+  "strength": "hard",
+  "reason": "点到直线的距离公式针对直线的一般式 Ax+By+C=0。"
+ },
+ {
+  "topicId": "cnm_h175",
+  "prerequisiteId": "cnm_h174",
+  "strength": "hard",
+  "reason": "两条平行直线的距离可以看成一条上的点到另一条的距离。"
+ },
+ {
+  "topicId": "cnm_h175",
+  "prerequisiteId": "cnm_h168",
+  "strength": "hard",
+  "reason": "只有已经判定两条直线平行，才谈它们之间的距离。"
+ },
+ {
+  "topicId": "cnm_h176",
+  "prerequisiteId": "cnm_h173",
+  "strength": "hard",
+  "reason": "圆的标准方程来自定义：圆上的点到圆心的距离等于半径。"
+ },
+ {
+  "topicId": "cnm_h176",
+  "prerequisiteId": "cnm_250",
+  "strength": "hard",
+  "reason": "写圆的方程之前，要先认识圆心、半径和圆上的点。"
+ },
+ {
+  "topicId": "cnm_h177",
+  "prerequisiteId": "cnm_h176",
+  "strength": "hard",
+  "reason": "一般方程由标准方程展开得到，也能配方后回到圆心和半径。"
+ },
+ {
+  "topicId": "cnm_h178",
+  "prerequisiteId": "cnm_h176",
+  "strength": "hard",
+  "reason": "由几何条件求圆的方程，通常先设标准方程再定圆心和半径。"
+ },
+ {
+  "topicId": "cnm_h178",
+  "prerequisiteId": "cnm_h171",
+  "strength": "soft",
+  "reason": "有的条件是圆心在某条直线上，这时要用直线方程。"
+ },
+ {
+  "topicId": "cnm_h179",
+  "prerequisiteId": "cnm_h176",
+  "strength": "hard",
+  "reason": "判断直线与圆的位置，要先有圆的方程。"
+ },
+ {
+  "topicId": "cnm_h179",
+  "prerequisiteId": "cnm_h174",
+  "strength": "hard",
+  "reason": "比较圆心到直线的距离和半径，就能判断相交、相切或相离。"
+ },
+ {
+  "topicId": "cnm_h180",
+  "prerequisiteId": "cnm_h179",
+  "strength": "hard",
+  "reason": "只有直线与圆相交时，才有一条弦可以求长度。"
+ },
+ {
+  "topicId": "cnm_h181",
+  "prerequisiteId": "cnm_h176",
+  "strength": "hard",
+  "reason": "判断两个圆的位置，要知道每个圆的圆心和半径。"
+ },
+ {
+  "topicId": "cnm_h182",
+  "prerequisiteId": "cnm_h179",
+  "strength": "hard",
+  "reason": "直线与圆的应用题先判断位置，再求弦长或切线长。"
+ },
+ {
+  "topicId": "cnm_h182",
+  "prerequisiteId": "cnm_h180",
+  "strength": "soft",
+  "reason": "许多应用最后要落到弦长。"
+ },
+ {
+  "topicId": "cnm_h183",
+  "prerequisiteId": "cnm_h173",
+  "strength": "hard",
+  "reason": "椭圆定义用到平面上的两点距离，要先会算距离。"
+ },
+ {
+  "topicId": "cnm_h183",
+  "prerequisiteId": "cnm_h176",
+  "strength": "soft",
+  "reason": "椭圆可以看成把圆在一个方向上拉伸，圆的方程是对照。"
+ },
+ {
+  "topicId": "cnm_h183",
+  "prerequisiteId": "cnm_h171",
+  "strength": "soft",
+  "reason": "用坐标研究椭圆时，平面上的直线方程是后面求交点的基础。"
+ },
+ {
+  "topicId": "cnm_h184",
+  "prerequisiteId": "cnm_h183",
+  "strength": "hard",
+  "reason": "椭圆的标准方程由定义里的距离之和推导出来。"
+ },
+ {
+  "topicId": "cnm_h185",
+  "prerequisiteId": "cnm_h184",
+  "strength": "hard",
+  "reason": "a、b、c 的关系 a²=b²+c² 是标准方程里的参数关系。"
+ },
+ {
+  "topicId": "cnm_h186",
+  "prerequisiteId": "cnm_h184",
+  "strength": "hard",
+  "reason": "范围、对称性和顶点都从标准方程读出。"
+ },
+ {
+  "topicId": "cnm_h187",
+  "prerequisiteId": "cnm_h186",
+  "strength": "hard",
+  "reason": "简单应用要先会用椭圆的顶点和 a、b、c。"
+ },
+ {
+  "topicId": "cnm_h188",
+  "prerequisiteId": "cnm_h183",
+  "strength": "hard",
+  "reason": "双曲线把椭圆定义里的距离之和改成距离之差的绝对值。"
+ },
+ {
+  "topicId": "cnm_h189",
+  "prerequisiteId": "cnm_h188",
+  "strength": "hard",
+  "reason": "双曲线的标准方程由距离之差的定义推出。"
+ },
+ {
+  "topicId": "cnm_h189",
+  "prerequisiteId": "cnm_h184",
+  "strength": "soft",
+  "reason": "标准方程的写法与椭圆类似，只是符号和 a、b 的关系不同。"
+ },
+ {
+  "topicId": "cnm_h190",
+  "prerequisiteId": "cnm_h189",
+  "strength": "hard",
+  "reason": "双曲线的顶点、范围和对称性由标准方程读出。"
+ },
+ {
+  "topicId": "cnm_h191",
+  "prerequisiteId": "cnm_h189",
+  "strength": "hard",
+  "reason": "渐近线的方程由双曲线的标准方程确定。"
+ },
+ {
+  "topicId": "cnm_h192",
+  "prerequisiteId": "cnm_h183",
+  "strength": "hard",
+  "reason": "抛物线仍用距离定义，只是一边改成到焦点、一边改成到准线。"
+ },
+ {
+  "topicId": "cnm_h193",
+  "prerequisiteId": "cnm_h192",
+  "strength": "hard",
+  "reason": "抛物线的标准方程由焦点和准线的定义推导。"
+ },
+ {
+  "topicId": "cnm_h194",
+  "prerequisiteId": "cnm_h193",
+  "strength": "hard",
+  "reason": "抛物线的顶点、对称轴和开口由标准方程读出。"
+ },
+ {
+  "topicId": "cnm_h195",
+  "prerequisiteId": "cnm_h194",
+  "strength": "hard",
+  "reason": "抛物线的简单应用要先会用它的标准方程和焦点。"
+ },
+ {
+  "topicId": "cnm_h196",
+  "prerequisiteId": "cnm_h184",
+  "strength": "hard",
+  "reason": "把直线代入椭圆方程后看交点个数，要先有椭圆方程。"
+ },
+ {
+  "topicId": "cnm_h196",
+  "prerequisiteId": "cnm_h171",
+  "strength": "hard",
+  "reason": "直线要写成可以代入的方程，一般式或斜截式都可以。"
+ },
+ {
+  "topicId": "cnm_h197",
+  "prerequisiteId": "cnm_h027",
+  "strength": "hard",
+  "reason": "数列是定义在正整数集上的函数，要先有函数的概念。"
+ },
+ {
+  "topicId": "cnm_h198",
+  "prerequisiteId": "cnm_h197",
+  "strength": "hard",
+  "reason": "列举、通项和图象都是在表示同一个数列。"
+ },
+ {
+  "topicId": "cnm_h198",
+  "prerequisiteId": "cnm_h028",
+  "strength": "soft",
+  "reason": "通项公式里的 n 有取值范围，这和函数的定义域是同一件事。"
+ },
+ {
+  "topicId": "cnm_h199",
+  "prerequisiteId": "cnm_h198",
+  "strength": "hard",
+  "reason": "用通项求指定的一项，要先知道通项是数列的一种表示。"
+ },
+ {
+  "topicId": "cnm_h200",
+  "prerequisiteId": "cnm_h199",
+  "strength": "hard",
+  "reason": "简单递推用前一项表示后一项，要先分清每一项的序号。"
+ },
+ {
+  "topicId": "cnm_h201",
+  "prerequisiteId": "cnm_h197",
+  "strength": "hard",
+  "reason": "等差数列是特殊的数列，从第二项起差为同一个常数。"
+ },
+ {
+  "topicId": "cnm_h202",
+  "prerequisiteId": "cnm_h201",
+  "strength": "hard",
+  "reason": "通项 a_n=a_1+(n−1)d 直接来自等差的定义。"
+ },
+ {
+  "topicId": "cnm_h202",
+  "prerequisiteId": "cnm_h199",
+  "strength": "hard",
+  "reason": "等差通项仍是数列的通项，要先会把序号代入通项。"
+ },
+ {
+  "topicId": "cnm_h203",
+  "prerequisiteId": "cnm_h202",
+  "strength": "hard",
+  "reason": "等差中项由相邻项的关系得到，和通项用的是同一个公差。"
+ },
+ {
+  "topicId": "cnm_h204",
+  "prerequisiteId": "cnm_h202",
+  "strength": "hard",
+  "reason": "前 n 项和公式由通项逐项相加或倒序相加得到。"
+ },
+ {
+  "topicId": "cnm_h205",
+  "prerequisiteId": "cnm_h202",
+  "strength": "hard",
+  "reason": "把通项 a_n 看成 n 的一次函数，要先有通项。"
+ },
+ {
+  "topicId": "cnm_h206",
+  "prerequisiteId": "cnm_h204",
+  "strength": "hard",
+  "reason": "等差数列的实际问题通常既要用通项，也要用求和。"
+ },
+ {
+  "topicId": "cnm_h207",
+  "prerequisiteId": "cnm_h197",
+  "strength": "hard",
+  "reason": "等比数列是特殊的数列，从第二项起相邻项的比是同一个常数。"
+ },
+ {
+  "topicId": "cnm_h208",
+  "prerequisiteId": "cnm_h207",
+  "strength": "hard",
+  "reason": "通项 a_n=a_1 q^(n−1) 来自等比的定义。"
+ },
+ {
+  "topicId": "cnm_h208",
+  "prerequisiteId": "cnm_h199",
+  "strength": "hard",
+  "reason": "代入序号求某一项，仍然是通项公式的用法。"
+ },
+ {
+  "topicId": "cnm_h209",
+  "prerequisiteId": "cnm_h208",
+  "strength": "hard",
+  "reason": "等比中项满足平方关系，这个关系由公比不变得到。"
+ },
+ {
+  "topicId": "cnm_h210",
+  "prerequisiteId": "cnm_h208",
+  "strength": "hard",
+  "reason": "前 n 项和由通项组成的等比求和公式得到。"
+ },
+ {
+  "topicId": "cnm_h211",
+  "prerequisiteId": "cnm_h208",
+  "strength": "hard",
+  "reason": "把通项看成指数型函数，要先有等比通项。"
+ },
+ {
+  "topicId": "cnm_h211",
+  "prerequisiteId": "cnm_h041",
+  "strength": "hard",
+  "reason": "等比通项和指数函数是同一类增长，只是定义域一个离散、一个连续。"
+ },
+ {
+  "topicId": "cnm_h212",
+  "prerequisiteId": "cnm_h210",
+  "strength": "hard",
+  "reason": "分期增长、衰减一类问题要用等比通项或求和。"
+ },
+ {
+  "topicId": "cnm_h213",
+  "prerequisiteId": "cnm_h200",
+  "strength": "hard",
+  "reason": "数学归纳法讨论与正整数 n 有关的命题，递推是它最直接的背景。"
+ },
+ {
+  "topicId": "cnm_h214",
+  "prerequisiteId": "cnm_h213",
+  "strength": "hard",
+  "reason": "用归纳法证明时，要先会写奠基和归纳递推这两步。"
+ },
+ {
+  "topicId": "cnm_h214",
+  "prerequisiteId": "cnm_h202",
+  "strength": "soft",
+  "reason": "教材里较早的归纳法例题经常是等差通项这一类等式。"
+ },
+ {
+  "topicId": "cnm_h215",
+  "prerequisiteId": "cnm_h032",
+  "strength": "hard",
+  "reason": "平均变化率比较的是函数值怎样随自变量变化，要先会看单调性。"
+ },
+ {
+  "topicId": "cnm_h216",
+  "prerequisiteId": "cnm_h215",
+  "strength": "hard",
+  "reason": "瞬时变化率是平均变化率在增量趋于 0 时的极限，先要会算平均变化率。"
+ },
+ {
+  "topicId": "cnm_h217",
+  "prerequisiteId": "cnm_h216",
+  "strength": "hard",
+  "reason": "导数就是这一点的瞬时变化率，形成过程用到极限思想。"
+ },
+ {
+  "topicId": "cnm_h218",
+  "prerequisiteId": "cnm_h217",
+  "strength": "hard",
+  "reason": "把每一点的导数再看成自变量的函数，就得到导函数。"
+ },
+ {
+  "topicId": "cnm_h219",
+  "prerequisiteId": "cnm_h217",
+  "strength": "hard",
+  "reason": "导数的几何意义是切线斜率，数值仍是这一点的导数。"
+ },
+ {
+  "topicId": "cnm_h219",
+  "prerequisiteId": "cnm_h166",
+  "strength": "soft",
+  "reason": "切线斜率就是直线斜率，斜率和倾斜角已经在直线方程里学过。"
+ },
+ {
+  "topicId": "cnm_h220",
+  "prerequisiteId": "cnm_h219",
+  "strength": "hard",
+  "reason": "写切线方程要先知道切线斜率等于该点的导数值。"
+ },
+ {
+  "topicId": "cnm_h220",
+  "prerequisiteId": "cnm_h169",
+  "strength": "hard",
+  "reason": "有了切点和斜率之后，用直线的点斜式写出切线。"
+ },
+ {
+  "topicId": "cnm_h221",
+  "prerequisiteId": "cnm_h217",
+  "strength": "hard",
+  "reason": "基本函数的导数公式来自导数定义下的计算。"
+ },
+ {
+  "topicId": "cnm_h221",
+  "prerequisiteId": "cnm_h037",
+  "strength": "soft",
+  "reason": "幂函数的导数是最先由定义推出的一批基本公式。"
+ },
+ {
+  "topicId": "cnm_h222",
+  "prerequisiteId": "cnm_h221",
+  "strength": "hard",
+  "reason": "四则运算的求导法则作用在基本导数上，得到更复杂的函数。"
+ },
+ {
+  "topicId": "cnm_h223",
+  "prerequisiteId": "cnm_h222",
+  "strength": "hard",
+  "reason": "f(ax+b) 的导数是链式法则的最简单情形，要先会四则运算求导。"
+ },
+ {
+  "topicId": "cnm_h223",
+  "prerequisiteId": "cnm_h042",
+  "strength": "soft",
+  "reason": "指数、对数一类函数套上 ax+b 时，就要用这种简单复合。"
+ },
+ {
+  "topicId": "cnm_h224",
+  "prerequisiteId": "cnm_h222",
+  "strength": "hard",
+  "reason": "用导数判断单调性，要先能把导数求出来。"
+ },
+ {
+  "topicId": "cnm_h225",
+  "prerequisiteId": "cnm_h224",
+  "strength": "hard",
+  "reason": "求单调区间就是解导数大于 0 或小于 0 的不等式。"
+ },
+ {
+  "topicId": "cnm_h226",
+  "prerequisiteId": "cnm_h224",
+  "strength": "hard",
+  "reason": "极值出现在单调性发生改变的地方，必要条件和充分条件都由此而来。"
+ },
+ {
+  "topicId": "cnm_h227",
+  "prerequisiteId": "cnm_h226",
+  "strength": "hard",
+  "reason": "闭区间上的最值要比较端点值和区间内的极值。"
+ },
+ {
+  "topicId": "cnm_h227",
+  "prerequisiteId": "cnm_h034",
+  "strength": "soft",
+  "reason": "最值的含义在函数性质里已经定义，这里改用导数来求。"
+ },
+ {
+  "topicId": "cnm_h228",
+  "prerequisiteId": "cnm_h227",
+  "strength": "hard",
+  "reason": "利润最大、用料最省，都是把实际问题化成闭区间或开区间上的最值。"
+ },
+ {
+  "topicId": "cnm_h229",
+  "prerequisiteId": "cnm_h225",
+  "strength": "hard",
+  "reason": "不超过三次的多项式，单调区间由它的导数这个不超过二次的多项式决定。"
+ },
+ {
+  "topicId": "cnm_h229",
+  "prerequisiteId": "cnm_h227",
+  "strength": "hard",
+  "reason": "同一类多项式的极值和闭区间最值，用导数的符号和端点一起判断。"
+ },
+ {
+  "topicId": "cnm_h230",
+  "prerequisiteId": "cnm_286",
+  "strength": "soft",
+  "reason": "用列举法数清互斥的几类结果，就是分类加法的具体做法。"
+ },
+ {
+  "topicId": "cnm_h231",
+  "prerequisiteId": "cnm_h230",
+  "strength": "hard",
+  "reason": "分步乘法常和分类加法一起用，要先分清什么时候该相加。"
+ },
+ {
+  "topicId": "cnm_h232",
+  "prerequisiteId": "cnm_h231",
+  "strength": "hard",
+  "reason": "综合计数先判断哪一段分步相乘，再处理其中的分类。"
+ },
+ {
+  "topicId": "cnm_h233",
+  "prerequisiteId": "cnm_h231",
+  "strength": "hard",
+  "reason": "排列的个数由分步选取每个位置得到，顺序不同算不同。"
+ },
+ {
+  "topicId": "cnm_h234",
+  "prerequisiteId": "cnm_h233",
+  "strength": "hard",
+  "reason": "排列数公式是排列定义的计数结果。"
+ },
+ {
+  "topicId": "cnm_h235",
+  "prerequisiteId": "cnm_h234",
+  "strength": "hard",
+  "reason": "排队、分配职务要用排列数，而不是只选人。"
+ },
+ {
+  "topicId": "cnm_h236",
+  "prerequisiteId": "cnm_h233",
+  "strength": "hard",
+  "reason": "组合与排列的差别就是不计顺序，要先知道排列计顺序。"
+ },
+ {
+  "topicId": "cnm_h237",
+  "prerequisiteId": "cnm_h236",
+  "strength": "hard",
+  "reason": "组合数公式由排列数除掉内部顺序得到。"
+ },
+ {
+  "topicId": "cnm_h237",
+  "prerequisiteId": "cnm_h234",
+  "strength": "soft",
+  "reason": "组合数等于排列数除以 k 的阶乘，计算时要先会排列数。"
+ },
+ {
+  "topicId": "cnm_h238",
+  "prerequisiteId": "cnm_h237",
+  "strength": "hard",
+  "reason": "组合数的对称性和加法公式都是组合数的性质。"
+ },
+ {
+  "topicId": "cnm_h239",
+  "prerequisiteId": "cnm_h237",
+  "strength": "hard",
+  "reason": "选人、抽样这类不计顺序的问题直接使用组合数。"
+ },
+ {
+  "topicId": "cnm_h240",
+  "prerequisiteId": "cnm_h237",
+  "strength": "hard",
+  "reason": "二项式系数就是组合数，展开式的每一项都用 C(n,k)。"
+ },
+ {
+  "topicId": "cnm_h241",
+  "prerequisiteId": "cnm_h240",
+  "strength": "hard",
+  "reason": "指定项和它的系数都从二项式定理的一般项读出。"
+ },
+ {
+  "topicId": "cnm_h242",
+  "prerequisiteId": "cnm_h240",
+  "strength": "hard",
+  "reason": "全部二项式系数之和由定理令 a=b=1 得到。"
+ },
+ {
+  "topicId": "cnm_h242",
+  "prerequisiteId": "cnm_h238",
+  "strength": "soft",
+  "reason": "系数的对称来自组合数 C(n,k)=C(n,n−k)。"
+ },
+ {
+  "topicId": "cnm_h243",
+  "prerequisiteId": "cnm_h242",
+  "strength": "hard",
+  "reason": "杨辉三角的每一行就是二项式系数，行和等于 2 的 n 次方。"
+ },
+ {
+  "topicId": "cnm_h244",
+  "prerequisiteId": "cnm_h137",
+  "strength": "hard",
+  "reason": "在等可能的结果里计算条件概率，先要会古典概型。"
+ },
+ {
+  "topicId": "cnm_h245",
+  "prerequisiteId": "cnm_h244",
+  "strength": "hard",
+  "reason": "乘法公式把同时发生写成先发生一个再乘条件概率。"
+ },
+ {
+  "topicId": "cnm_h245",
+  "prerequisiteId": "cnm_h141",
+  "strength": "soft",
+  "reason": "独立事件相乘是乘法公式在条件概率等于自身概率时的特例。"
+ },
+ {
+  "topicId": "cnm_h246",
+  "prerequisiteId": "cnm_h245",
+  "strength": "hard",
+  "reason": "全概率把每一类原因下的路径概率相加，每一类都用乘法公式。"
+ },
+ {
+  "topicId": "cnm_h247",
+  "prerequisiteId": "cnm_h246",
+  "strength": "hard",
+  "reason": "贝叶斯公式的分母就是结果的全概率。"
+ },
+ {
+  "topicId": "cnm_h248",
+  "prerequisiteId": "cnm_h244",
+  "strength": "hard",
+  "reason": "用 P(B|A) 是否等于 P(B) 来认识独立，要先会条件概率。"
+ },
+ {
+  "topicId": "cnm_h248",
+  "prerequisiteId": "cnm_h140",
+  "strength": "hard",
+  "reason": "这里把必修里的相互独立改写成条件概率的语言。"
+ },
+ {
+  "topicId": "cnm_h249",
+  "prerequisiteId": "cnm_h134",
+  "strength": "hard",
+  "reason": "随机变量把每个样本点对应到一个实数，要先有样本空间。"
+ },
+ {
+  "topicId": "cnm_h249",
+  "prerequisiteId": "cnm_h245",
+  "strength": "soft",
+  "reason": "后面用分布列算概率时，仍会用到事件同时发生的乘法。"
+ },
+ {
+  "topicId": "cnm_h250",
+  "prerequisiteId": "cnm_h249",
+  "strength": "hard",
+  "reason": "分布列是离散型随机变量每个取值的概率表。"
+ },
+ {
+  "topicId": "cnm_h251",
+  "prerequisiteId": "cnm_h250",
+  "strength": "hard",
+  "reason": "两点分布是只取 0 和 1 的一种分布列。"
+ },
+ {
+  "topicId": "cnm_h252",
+  "prerequisiteId": "cnm_h250",
+  "strength": "hard",
+  "reason": "均值用分布列里的取值和概率加权相加。"
+ },
+ {
+  "topicId": "cnm_h253",
+  "prerequisiteId": "cnm_h252",
+  "strength": "hard",
+  "reason": "方差用取值偏离均值的平方来定义，要先算出均值。"
+ },
+ {
+  "topicId": "cnm_h254",
+  "prerequisiteId": "cnm_h251",
+  "strength": "hard",
+  "reason": "一次伯努利试验的结果可以用两点分布表示。"
+ },
+ {
+  "topicId": "cnm_h255",
+  "prerequisiteId": "cnm_h254",
+  "strength": "hard",
+  "reason": "二项分布记录 n 次伯努利试验的成功次数。"
+ },
+ {
+  "topicId": "cnm_h255",
+  "prerequisiteId": "cnm_h240",
+  "strength": "hard",
+  "reason": "成功次数的概率里出现组合数，和二项式系数是同一个数。"
+ },
+ {
+  "topicId": "cnm_h256",
+  "prerequisiteId": "cnm_h255",
+  "strength": "hard",
+  "reason": "均值 np 和方差 np(1−p) 是二项分布的数字特征。"
+ },
+ {
+  "topicId": "cnm_h256",
+  "prerequisiteId": "cnm_h252",
+  "strength": "hard",
+  "reason": "这两个公式是均值和方差在二项分布上的结果。"
+ },
+ {
+  "topicId": "cnm_h257",
+  "prerequisiteId": "cnm_h237",
+  "strength": "hard",
+  "reason": "不放回抽取的概率用组合数计算分子和分母。"
+ },
+ {
+  "topicId": "cnm_h257",
+  "prerequisiteId": "cnm_h250",
+  "strength": "hard",
+  "reason": "超几何分布也要写成每个取值对应一个概率的分布列。"
+ },
+ {
+  "topicId": "cnm_h258",
+  "prerequisiteId": "cnm_h257",
+  "strength": "hard",
+  "reason": "超几何分布的均值 nK/N 针对的就是这个分布。"
+ },
+ {
+  "topicId": "cnm_h258",
+  "prerequisiteId": "cnm_h252",
+  "strength": "soft",
+  "reason": "它仍是分布列均值的一个封闭公式。"
+ },
+ {
+  "topicId": "cnm_h259",
+  "prerequisiteId": "cnm_h127",
+  "strength": "hard",
+  "reason": "正态曲线的形状是从频率分布直方图的外轮廓看出来的。"
+ },
+ {
+  "topicId": "cnm_h259",
+  "prerequisiteId": "cnm_h252",
+  "strength": "soft",
+  "reason": "正态曲线的对称轴就是这个分布的均值。"
+ },
+ {
+  "topicId": "cnm_h260",
+  "prerequisiteId": "cnm_h259",
+  "strength": "hard",
+  "reason": "经验规则说的是正态曲线在均值两侧若干个标准差内的比例。"
+ },
+ {
+  "topicId": "cnm_h261",
+  "prerequisiteId": "cnm_h130",
+  "strength": "hard",
+  "reason": "看成对数据之前，要会用样本的数字特征认识一组数据。"
+ },
+ {
+  "topicId": "cnm_h262",
+  "prerequisiteId": "cnm_h261",
+  "strength": "hard",
+  "reason": "相关系数把散点图上的线性趋势量化。"
+ },
+ {
+  "topicId": "cnm_h263",
+  "prerequisiteId": "cnm_h262",
+  "strength": "hard",
+  "reason": "比较相关性强弱，就是比较样本相关系数的绝对值。"
+ },
+ {
+  "topicId": "cnm_h264",
+  "prerequisiteId": "cnm_h261",
+  "strength": "hard",
+  "reason": "只有先看到线性相关，才用一条直线去拟合。"
+ },
+ {
+  "topicId": "cnm_h265",
+  "prerequisiteId": "cnm_h264",
+  "strength": "hard",
+  "reason": "最小二乘是为这条带误差的直线选择具体参数。"
+ },
+ {
+  "topicId": "cnm_h266",
+  "prerequisiteId": "cnm_h265",
+  "strength": "hard",
+  "reason": "斜率和截距的公式是最小二乘原理算出来的估计。"
+ },
+ {
+  "topicId": "cnm_h266",
+  "prerequisiteId": "cnm_219",
+  "strength": "soft",
+  "reason": "推导斜率时会出现二次式的和，一元二次方程是代数背景。"
+ },
+ {
+  "topicId": "cnm_h267",
+  "prerequisiteId": "cnm_h266",
+  "strength": "hard",
+  "reason": "把新的 x 代入已经估计出的直线，才得到预测值。"
+ },
+ {
+  "topicId": "cnm_h268",
+  "prerequisiteId": "cnm_h142",
+  "strength": "hard",
+  "reason": "列联表里的每一格都是一类结果的频数，频数和频率在必修里已经用过。"
+ },
+ {
+  "topicId": "cnm_h268",
+  "prerequisiteId": "cnm_h230",
+  "strength": "soft",
+  "reason": "表格的行合计、列合计是把互斥的格子相加。"
+ },
+ {
+  "topicId": "cnm_h269",
+  "prerequisiteId": "cnm_h268",
+  "strength": "hard",
+  "reason": "独立性检验看的就是这张列联表偏离独立假设有多远。"
+ },
+ {
+  "topicId": "cnm_h269",
+  "prerequisiteId": "cnm_h140",
+  "strength": "soft",
+  "reason": "这里的独立和事件相互独立是同一种想法，用在分类变量上。"
+ },
+ {
+  "topicId": "cnm_h270",
+  "prerequisiteId": "cnm_h269",
+  "strength": "hard",
+  "reason": "统计量是把独立性检验的偏离程度算成一个数。"
+ },
+ {
+  "topicId": "cnm_h271",
+  "prerequisiteId": "cnm_h267",
+  "strength": "hard",
+  "reason": "建立统计模型进行预测，核心的一步是用回归直线做预测并回头检验。"
+ },
+ {
+  "topicId": "cnm_h271",
+  "prerequisiteId": "cnm_h269",
+  "strength": "soft",
+  "reason": "同一册的统计建模也会碰到分类变量是否有关联。"
+ },
+ {
+  "topicId": "cnm_h038",
+  "prerequisiteId": "cnm_236",
+  "strength": "soft",
+  "reason": "学习「用函数描述简单对应」需要先掌握「实际问题与二次函数」。"
+ },
+ {
+  "topicId": "cnm_316",
+  "prerequisiteId": "cnm_h043",
+  "strength": "hard",
+  "reason": "指数式与对数式互化直接用对数的定义，要先理解 log_a c 表示 a 的多少次方等于 c。"
+ },
+ {
+  "topicId": "cnm_316",
+  "prerequisiteId": "cnm_h040",
+  "strength": "hard",
+  "reason": "互化中的底数与指数要先会算指数幂。"
+ }
+]

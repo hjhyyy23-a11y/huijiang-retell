@@ -1,0 +1,9 @@
+{
+  "name": "ocrQuestion",
+  "version": "1.0.0",
+  "description": "拍照识题（微信 OCR）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
