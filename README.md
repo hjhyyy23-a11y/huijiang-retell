@@ -4,6 +4,8 @@
 
 面向中学数学的微信小程序：用一个三步闭环解决「AI 讲完还是不会」的问题。
 
+开源仓库：<https://github.com/hjhyyy23-a11y/huijiang-retell>
+
 ## 三步闭环
 
 1. **问清楚**：补齐题目、学到哪、卡在哪、试过什么；
@@ -11,7 +13,8 @@
 3. **讲回来**：强制学生用自己的话复述，讲不出来就是没懂。
 
 仓库同时包含一套可离线运行的题库诊断站（自适应诊断 + 概念卡），题库数据与
-[math-question-bank](https://github.com/JudgePeach/math-question-bank) 同源。
+[cn-math-taxonomy](https://github.com/hjhyyy23-a11y/cn-math-taxonomy) 同源（原仓库为
+[JudgePeach/math-question-bank](https://github.com/JudgePeach/math-question-bank)，我们 fork 后使用）。
 
 ## 目录结构
 
@@ -70,7 +73,7 @@ node 07-诊断站/tools/validate.js
 
 ## 题库数据
 
-题目与知识点数据来自 [JudgePeach/math-question-bank](https://github.com/JudgePeach/math-question-bank)。
+题目与知识点数据来自 [cn-math-taxonomy](https://github.com/hjhyyy23-a11y/cn-math-taxonomy)（原仓库 [JudgePeach/math-question-bank](https://github.com/JudgePeach/math-question-bank)，我们 fork 后使用）。
 `01`/`02` 的 `data/` 与 `07-诊断站/data/` 为自动生成数据，请勿手改；需要更新时从源题库重新构建。
 
 ## 已知未完成项
