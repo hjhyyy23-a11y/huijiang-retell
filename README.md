@@ -84,4 +84,4 @@ node 07-诊断站/tools/validate.js
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 JudgePeach
+[MIT](LICENSE) © 2026 何梓嘉 (hjhyyy23-a11y)
